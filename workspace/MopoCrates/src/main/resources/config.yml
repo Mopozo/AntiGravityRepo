@@ -1,0 +1,20 @@
+# MopoCrates Configuration
+viewer-radius: 24.0
+max-viewers-per-tick: 32
+autosave-interval-seconds: 300
+preview-duration-seconds: 15
+
+performance:
+  max-particles-per-tick: 160
+  max-particles-per-layer: 48
+  idle-particle-multiplier: 1.0
+  idle-tick-interval: 4
+  distance-lod: true
+  display-view-range: 0.5
+
+defaults:
+  cooldown-seconds: 0
+  key-material: TRIPWIRE_HOOK
+  hologram-offset-y: 2.55
+  interaction-width: 1.35
+  interaction-height: 1.65

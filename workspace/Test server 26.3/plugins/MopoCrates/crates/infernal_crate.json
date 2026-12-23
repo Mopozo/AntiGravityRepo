@@ -1,0 +1,89 @@
+{
+  "id": "infernal_crate",
+  "displayName": "<red><bold>Infernal Crate",
+  "description": "Volcanic Nether forge burning with molten riches.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "BLAZE_ROD",
+  "keyDisplayName": "<red><bold>Infernal Key",
+  "keyLore": [
+    "<gray>Use at a <red>Infernal Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<red><bold>INFERNAL CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "infernal_forge",
+  "idleEffectId": "infernal_eruption",
+  "openEffectId": "infernal_eruption",
+  "winEffectId": "celestial_burst",
+  "animationId": "volcanic_eruption",
+  "rewards": [
+    {
+      "id": "i_blaze",
+      "displayName": "<gold>Blaze Rods",
+      "material": "BLAZE_ROD",
+      "amount": 12,
+      "weight": 36.0,
+      "rarityColor": "#FB923C",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "i_quartz",
+      "displayName": "<white>Nether Quartz",
+      "material": "QUARTZ",
+      "amount": 48,
+      "weight": 30.0,
+      "rarityColor": "#E2E8F0",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "i_magma",
+      "displayName": "<red>Magma Cream",
+      "material": "MAGMA_CREAM",
+      "amount": 16,
+      "weight": 20.0,
+      "rarityColor": "#FF6B2B",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "i_debris",
+      "displayName": "<dark_gray><bold>Ancient Debris",
+      "material": "ANCIENT_DEBRIS",
+      "amount": 2,
+      "weight": 10.0,
+      "rarityColor": "#A8A29E",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "i_ingot",
+      "displayName": "<dark_purple><bold>Netherite Ingot",
+      "material": "NETHERITE_INGOT",
+      "amount": 1,
+      "weight": 4.0,
+      "rarityColor": "#C084FC",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+settings:
+  luckThreshold: 0.6
+  minParticleRarityOrder: 3
+  broadcastRarityOrder: 5
+  baseExpRequired: 100.0
+  expGrowthMultiplier: 1.35
+  baseRingSlots: 1
+  maxRingSlots: 9
+  autosaveIntervalSeconds: 300
+  permissionStatMode: MAX
+  defaultMinWaitTicks: 100
+  defaultMaxWaitTicks: 600
+  minClampedWaitTicks: 8
+
+rarities:
+  common:
+    displayName: <#B0B0B0>Common
+    order: 1
+    colors:
+    - '#B0B0B0'
+    - '#FFFFFF'
+  uncommon:
+    displayName: <#55FF55>Uncommon
+    order: 2
+    colors:
+    - '#55FF55'
+    - '#00AA00'
+  rare:
+    displayName: <#55FFFF>Rare
+    order: 3
+    colors:
+    - '#55FFFF'
+    - '#0077FF'
+  epic:
+    displayName: <#AA00FF>Epic
+    order: 4
+    colors:
+    - '#AA00FF'
+    - '#FF55FF'
+  legendary:
+    displayName: <#FFAA00><bold>Legendary
+    order: 5
+    colors:
+    - '#FFAA00'
+    - '#FFFF55'
+    - '#FF6600'
+  mythic:
+    displayName: <gradient:#FF2255:#FF8800:#FFFF55:#AA00FF><bold>Mythic
+    order: 6
+    colors:
+    - '#FF2255'
+    - '#FF8800'
+    - '#FFFF55'
+    - '#AA00FF'
+
+mutations:
+  none:
+    displayName: <gray>None
+    prefixTag: ''
+    sellMultiplier: 1.0
+    expMultiplier: 1.0
+    weight: 75.0
+    glow: false
+  golden:
+    displayName: <#FFD700>Golden
+    prefixTag: '<#FFD700><bold>Golden</bold></#FFD700> '
+    sellMultiplier: 2.0
+    expMultiplier: 1.5
+    weight: 14.0
+    glow: true
+  diamond:
+    displayName: <#00E5FF>Diamond
+    prefixTag: '<#00E5FF><bold>Diamond</bold></#00E5FF> '
+    sellMultiplier: 3.5
+    expMultiplier: 2.0
+    weight: 6.0
+    glow: true
+  rainbow:
+    displayName: <rainbow>Rainbow</rainbow>
+    prefixTag: '<rainbow><bold>Rainbow</bold></rainbow> '
+    sellMultiplier: 6.0
+    expMultiplier: 3.0
+    weight: 3.5
+    glow: true
+  void:
+    displayName: <gradient:#6A0DAD:#2B004F:#C77DFF>Void</gradient>
+    prefixTag: '<gradient:#6A0DAD:#C77DFF><bold>Void</bold></gradient> '
+    sellMultiplier: 10.0
+    expMultiplier: 5.0
+    weight: 1.5
+    glow: true
+  admin:
+    displayName: ADMIN
+    prefixTag: 'ADMIN '
+    sellMultiplier: 5000.0
+    expMultiplier: 5000.0
+    weight: 1.0
+    glow: true
+
+skillTree:
+  anglers_focus:
+    name: <aqua>Angler's Focus
+    icon: FISHING_ROD
+    slot: 4
+    statType: LUCK
+    maxTier: 5
+    unlockCost: 250.0
+    baseUpgradeCost: 400.0
+    costMultiplier: 1.65
+    valuePerTier: 0.15
+    prerequisites: []
+    description:
+    - <gray>Increases your base fishing luck
+    - <gray>while holding this rod.
+  lucky_line:
+    name: <green>Lucky Line
+    icon: EMERALD
+    slot: 20
+    statType: LUCK
+    maxTier: 10
+    unlockCost: 750.0
+    baseUpgradeCost: 1000.0
+    costMultiplier: 1.75
+    valuePerTier: 0.25
+    prerequisites:
+    - anglers_focus
+    description:
+    - <gray>Substantially boosts rare catch odds
+    - <gray>through improved line tension.
+  swift_reel:
+    name: <yellow>Swift Reel
+    icon: CLOCK
+    slot: 22
+    statType: FISHING_SPEED
+    maxTier: 10
+    unlockCost: 750.0
+    baseUpgradeCost: 1000.0
+    costMultiplier: 1.7
+    valuePerTier: 0.6
+    prerequisites:
+    - anglers_focus
+    description:
+    - <gray>Shortens wait and lure times
+    - <gray>for faster catches.
+  tidal_wisdom:
+    name: <light_purple>Tidal Wisdom
+    icon: EXPERIENCE_BOTTLE
+    slot: 24
+    statType: EXP_MULTIPLIER
+    maxTier: 8
+    unlockCost: 900.0
+    baseUpgradeCost: 1200.0
+    costMultiplier: 1.75
+    valuePerTier: 0.15
+    prerequisites:
+    - anglers_focus
+    description:
+    - <gray>Boosts fishing EXP gained from
+    - <gray>every caught reward.
+  luck_multiplier:
+    name: <gold>Fortune Multiplier
+    icon: NETHER_STAR
+    slot: 37
+    statType: LUCK_MULTIPLIER
+    maxTier: 5
+    unlockCost: 3000.0
+    baseUpgradeCost: 4500.0
+    costMultiplier: 2.0
+    valuePerTier: 0.2
+    prerequisites:
+    - lucky_line
+    description:
+    - <gray>Multiplies your total effective
+    - <gray>fishing luck.
+  mutation_mastery:
+    name: <#AA00FF>Mutation Mastery
+    icon: AMETHYST_SHARD
+    slot: 39
+    statType: MUTATION_LUCK
+    maxTier: 5
+    unlockCost: 2500.0
+    baseUpgradeCost: 3500.0
+    costMultiplier: 1.9
+    valuePerTier: 0.25
+    prerequisites:
+    - lucky_line
+    description:
+    - <gray>Increases the chance of rolling
+    - <gray>rare mutations like Rainbow & Void.
+  golden_hook:
+    name: <#FFD700>Golden Hook
+    icon: GOLD_INGOT
+    slot: 41
+    statType: SELL_MULTIPLIER
+    maxTier: 6
+    unlockCost: 2000.0
+    baseUpgradeCost: 3000.0
+    costMultiplier: 1.85
+    valuePerTier: 0.2
+    prerequisites:
+    - swift_reel
+    description:
+    - <gray>Increases the sell value of all
+    - <gray>fish caught with this rod.
+  double_catch:
+    name: <#00E5FF>Twin Catch
+    icon: PRISMARINE_SHARD
+    slot: 43
+    statType: DOUBLE_CATCH
+    maxTier: 5
+    unlockCost: 5000.0
+    baseUpgradeCost: 7500.0
+    costMultiplier: 2.1
+    valuePerTier: 0.05
+    prerequisites:
+    - luck_multiplier
+    - swift_reel
+    description:
+    - <gray>Grants a chance to reel in a
+    - <gray>duplicate copy of your catch!
+
+rebirths:
+  '1':
+    requiredLevel: 5
+    requiredMoney: 2500.0
+    requiredTotalCatches: 15
+    requiredDrops:
+      nautilus_shell: 1
+    requiredPermission: ''
+    rewards:
+      baseLuck: 0.25
+      luckMultiplier: 0.1
+      fishingSpeed: 0.5
+      expMultiplier: 0.15
+      sellMultiplier: 0.15
+  '2':
+    requiredLevel: 10
+    requiredMoney: 10000.0
+    requiredTotalCatches: 50
+    requiredDrops:
+      prismarine_crystal: 2
+    requiredPermission: ''
+    rewards:
+      baseLuck: 0.4
+      luckMultiplier: 0.15
+      fishingSpeed: 0.75
+      expMultiplier: 0.2
+      sellMultiplier: 0.25
+  '3':
+    requiredLevel: 15
+    requiredMoney: 35000.0
+    requiredTotalCatches: 120
+    requiredDrops:
+      heart_of_the_sea: 1
+    requiredPermission: ''
+    rewards:
+      baseLuck: 0.6
+      luckMultiplier: 0.2
+      fishingSpeed: 1.0
+      expMultiplier: 0.25
+      sellMultiplier: 0.35
+  '4':
+    requiredLevel: 22
+    requiredMoney: 100000.0
+    requiredTotalCatches: 250
+    requiredDrops:
+      heart_of_the_sea: 2
+      abyssal_trident: 1
+    requiredPermission: ''
+    rewards:
+      baseLuck: 0.85
+      luckMultiplier: 0.25
+      fishingSpeed: 1.25
+      expMultiplier: 0.35
+      sellMultiplier: 0.5
+  '5':
+    requiredLevel: 30
+    requiredMoney: 250000.0
+    requiredTotalCatches: 500
+    requiredDrops:
+      abyssal_trident: 2
+    requiredPermission: ''
+    rewards:
+      baseLuck: 1.25
+      luckMultiplier: 0.35
+      fishingSpeed: 1.5
+      expMultiplier: 0.5
+      sellMultiplier: 0.75

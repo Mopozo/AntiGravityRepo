@@ -1,0 +1,22 @@
+# Fabric Mods (MC 26.3+)
+> **Scope**: Verified MC 26.3 & Fabric API (`0.169.4`) renames, input, permissions, inventory slots, 3D previews/EMF, and `NativeImage`. | **Not here**: Render caching ([gui-rendering.md](gui-rendering.md)), Gradle/Loom ([build-tooling.md](build-tooling.md)), networking ([networking-apis.md](networking-apis.md)).
+
+## Input & Screens
+- **1-indexed mouse buttons**: `InputConstants.MOUSE_BUTTON_LEFT == 1`, `MIDDLE == 2`, `RIGHT == 3` — *Override `AbstractWidget.isValidClickButton(MouseButtonInfo)` when needed; never hardcode `0`/`1`.*
+- **Screen & GUI API renames**: `GuiGraphics` → `GuiGraphicsExtractor` (`extractRenderState`, `extractWidgetRenderState`, `g.text(...)` replacing `drawString`, `g.entity(...)`, `g.skin(...)`, `g.itemDecorations(...)`, `g.setTooltipForNextFrame(...)`); `minecraft.screen` / `setScreen(...)` → `minecraft.gui.screen()` / `minecraft.gui.setScreen(...)`.
+- **Keyboard & text**: Use `InputConstants.Type.KEYBOARD` + `InputConstants.KEY_*` (`org.lwjgl.glfw` is not on compile classpath); `TextColor.fromLegacyFormat(cf)`; `LocalPlayer.sendOverlayMessage(comp)`. Modifier checks live on `Minecraft.getInstance().hasShiftDown()` / `hasControlDown()` / `hasAltDown()`; zoom/nudge keys are `KEY_EQUALS`, `KEY_ADD`, `KEY_MINUS`, `KEY_0`, `KEY_LEFT`, `KEY_RIGHT` (`KEY_SUBTRACT` does not exist).
+
+## Registration, Permissions & Inventory
+- **Fabric registration renames**: `ClientCommandManager` → `ClientCommands`; `KeyBindingHelper` → `KeyMappingHelper`.
+- **Permissions**: Check `player.permissions().hasPermission(Permissions.COMMANDS_GAMEMASTER)` or use `ModPermissionHelper.hasPermission(...)`.
+- **Inventory slot indices**: `Inventory.EQUIPMENT_SLOT_MAPPING`: `36=FEET`, `37=LEGS`, `38=CHEST`, `39=HEAD`, `40=OFFHAND` (`getContainerSize() == 43`) — *Convert via `ClientItemSyncHelper.toCreativeContainerSlot(invSlot)`.*
+- **MC 26.3 DataComponents & GradientEngine Signatures**: GradientEngine.parseFormattedText(String input, boolean resetItalic) requires the 2nd resetItalic arg (pass true for item names); retrieve an item's vanilla default component via stack.getItem().components().get(type); note Compostable, CookingFuel, and BrewingFuel take ResolvableInt/ResolvableFloat rather than primitives. — *Prevents MC 26.3 / MopoFabricLib compile errors when building component editors and reset-to-default actions.*
+
+## 3D Previews & Images
+- **Entity previews & EMF compatibility**: Use `ClientMannequin` (`Pose.STANDING`, `isCrouching = false`) or `ArmorStand` (`showArms = true`, `showBasePlate = false`, `wiggle = 10.0f`) via `GuiGraphicsExtractor.entity(...)` — *Never hook `EMFAnimationApi` on GUI preview entities (breaks Fresh Animations `.jem` limbs).*
+- **Live 3D cube head preview**: `GuiGraphicsExtractor.skin(Model.Simple, DynamicTexture id, scale, rotX, rotY, pivotY, x0, y0, x1, y1)` applies `translate(0, -1.601f, 0)` — *Center `8x8x8` boxes at `y = 17.2f` with `pivotY = -0.5f * viewportH / scale`.*
+- **Images**: `NativeImage.getPixel`/`setPixel` use ARGB order; `NativeImage.writeToFile(Path)` writes PNG directly.
+- **MC 26.3 GPU 3D GUI Quads & Block Atlas Textures**: Render custom 3D quads and thick lines inside GuiGraphicsExtractor via GuiElementRenderState records (g.guiRenderState.addGuiElement(...)) instead of pixel-by-pixel fill() loops: use RenderPipelines.GUI + TextureSetup.noTexture() (addVertexWith2DPose(pose, x, y).setColor(argb)) for solid quads, and RenderPipelines.GUI_TEXTURED + TextureSetup.singleTexture(atlas.getTextureView(), atlas.getSampler()) (addVertexWith2DPose(pose, x, y).setUv(u, v).setColor(argb)) with Minecraft.getInstance().getAtlasManager().getAtlasOrThrow(AtlasIds.BLOCKS) and cached getModelManager().getBlockStateModelSet().getParticleMaterial(block.defaultBlockState()).sprite() for real block textures; always wrap in g.enableScissor/disableScissor and return new ScreenRectangle(x, y, w, h).transformMaxBounds(pose) intersected with g.scissorStack.peek() from bounds() — *Prevents vertex-format order crashes, culling bugs, and slow CPU loops in 3D viewports.*
+
+## Sound & Audio
+- **Async `.ogg` decoding**: Resolve sound events via `SoundManager.getSoundEvent(id)` → `WeighedSoundEvents.getSound(RandomSource)` → `Sound.getPath()` → `ResourceManager.getResource(path)` + `new JOrbisAudioStream(in)` (`FloatSampleSource.readChunk` + `getFormat()`) on a background daemon thread, caching duration, waveform peaks, and bounded PCM LRU buffers — *Never decode audio files on the render thread.*

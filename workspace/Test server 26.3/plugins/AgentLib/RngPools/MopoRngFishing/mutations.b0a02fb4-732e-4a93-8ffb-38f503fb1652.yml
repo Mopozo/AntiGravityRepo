@@ -1,0 +1,55 @@
+name: mutations
+uuid: b0a02fb4-732e-4a93-8ffb-38f503fb1652
+typeID: FISHING_MUTATION
+luckThreshold: 0.6
+Hashmap:
+  '0':
+    Key:
+      id: rainbow
+      displayName: <rainbow>Rainbow</rainbow>
+      prefixTag: '<rainbow><bold>Rainbow</bold></rainbow> '
+      sellMultiplier: 6.0
+      expMultiplier: 3.0
+      weight: 3.5
+      glow: true
+    Value: 3.5
+  '1':
+    Key:
+      id: none
+      displayName: <gray>None
+      prefixTag: ''
+      sellMultiplier: 1.0
+      expMultiplier: 1.0
+      weight: 75.0
+      glow: false
+    Value: 75.0
+  '2':
+    Key:
+      id: void
+      displayName: <gradient:#6A0DAD:#2B004F:#C77DFF>Void</gradient>
+      prefixTag: '<gradient:#6A0DAD:#C77DFF><bold>Void</bold></gradient> '
+      sellMultiplier: 10.0
+      expMultiplier: 5.0
+      weight: 1.5
+      glow: true
+    Value: 1.5
+  '3':
+    Key:
+      id: diamond
+      displayName: <#00E5FF>Diamond
+      prefixTag: '<#00E5FF><bold>Diamond</bold></#00E5FF> '
+      sellMultiplier: 3.5
+      expMultiplier: 2.0
+      weight: 6.0
+      glow: true
+    Value: 6.0
+  '4':
+    Key:
+      id: golden
+      displayName: <#FFD700>Golden
+      prefixTag: '<#FFD700><bold>Golden</bold></#FFD700> '
+      sellMultiplier: 2.0
+      expMultiplier: 1.5
+      weight: 14.0
+      glow: true
+    Value: 14.0

@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "mopofabriclib",
+	"version": "${version}",
+	"name": "MopoFabricLib",
+	"description": "Reusable Minecraft 26.3 Fabric library: Dark Studio UI, Color Wheel/Chart, Gradients, SNBT, PluginBridge/Creative sync, Vault & Head tools.",
+	"authors": [
+		"Mopo"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mopo.fabriclib.MopoFabricLib"
+		],
+		"client": [
+			"com.mopo.fabriclib.client.MopoFabricLibClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": [
+			"~26.2",
+			"~26.3"
+		],
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

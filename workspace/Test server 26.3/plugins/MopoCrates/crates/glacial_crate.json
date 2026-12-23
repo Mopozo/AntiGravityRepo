@@ -1,0 +1,89 @@
+{
+  "id": "glacial_crate",
+  "displayName": "<blue><bold>Glacial Crate",
+  "description": "Frozen vault forged deep within ancient ice peaks.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "BLUE_ICE",
+  "keyDisplayName": "<aqua><bold>Glacial Key",
+  "keyLore": [
+    "<gray>Use at a <aqua>Glacial Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<aqua><bold>GLACIAL CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "glacial_vault",
+  "idleEffectId": "frost_halo",
+  "openEffectId": "frost_halo",
+  "winEffectId": "celestial_burst",
+  "animationId": "glacial_shatter",
+  "rewards": [
+    {
+      "id": "g_blueice",
+      "displayName": "<aqua>Blue Ice",
+      "material": "BLUE_ICE",
+      "amount": 16,
+      "weight": 38.0,
+      "rarityColor": "#7DD3FC",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "g_diamond",
+      "displayName": "<aqua>Diamonds",
+      "material": "DIAMOND",
+      "amount": 6,
+      "weight": 30.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "g_dblock",
+      "displayName": "<aqua>Diamond Block",
+      "material": "DIAMOND_BLOCK",
+      "amount": 1,
+      "weight": 20.0,
+      "rarityColor": "#0EA5E9",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "g_trident",
+      "displayName": "<aqua><bold>Frost Trident",
+      "material": "TRIDENT",
+      "amount": 1,
+      "weight": 8.0,
+      "rarityColor": "#22D3EE",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "g_god",
+      "displayName": "<gold><bold>Enchanted Golden Apple",
+      "material": "ENCHANTED_GOLDEN_APPLE",
+      "amount": 2,
+      "weight": 4.0,
+      "rarityColor": "#F59E0B",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "treasure_jackpot",
+  "name": "Treasure Jackpot",
+  "description": "Totem fountain, golden crown wave, and glittering pulse",
+  "layers": [
+    {
+      "shape": "FOUNTAIN",
+      "particle": "TOTEM_OF_UNDYING",
+      "colorHex": "#FACC15",
+      "colorEndHex": "#4ADE80",
+      "dustSize": 0.7,
+      "radius": 1.05,
+      "height": 1.8,
+      "count": 14,
+      "speed": 0.12,
+      "yOffset": 0.85,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "CROWN",
+      "particle": "DUST",
+      "colorHex": "#FACC15",
+      "colorEndHex": "#F59E0B",
+      "dustSize": 0.72,
+      "radius": 1.15,
+      "height": 0.6,
+      "count": 12,
+      "speed": 0.03,
+      "yOffset": 0.95,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "HEART_WAVE",
+      "particle": "WAX_ON",
+      "colorHex": "#FDE047",
+      "colorEndHex": "#F59E0B",
+      "dustSize": 0.7,
+      "radius": 1.2,
+      "height": 0.3,
+      "count": 10,
+      "speed": 0.02,
+      "yOffset": 1.25,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "ENTITY_PLAYER_LEVELUP",
+      "volume": 1.0,
+      "pitch": 1.15,
+      "delayTicks": 0
+    }
+  ]
+}

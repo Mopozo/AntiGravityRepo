@@ -1,0 +1,57 @@
+no-permission: Je hebt hier geen toestemming voor.
+player-only: Alleen spelers kunnen dit commando gebruiken.
+player-not-found: Speler <player> is niet online.
+usage: 'Gebruik: <usage>'
+invalid-number: <value> is geen geldig getal.
+reloaded: Configuratie herladen.
+version: 'Geïnstalleerde versie: <accent><version></accent>.'
+language-current: 'Standaardtaal: <accent><language></accent>'
+language-set: Standaardtaal ingesteld op <accent><language></accent>.
+language-unknown: 'Onbekende taal. Beschikbaar: <languages>'
+teleport-warmup: Teleportatie over <accent><time></accent> – niet bewegen!
+teleport-cancelled: Teleportatie geannuleerd omdat je bewoog of schade kreeg.
+cooldown: Wacht nog <time>.
+not-enough-money: Daarvoor heb je <amount> nodig.
+world-missing: De doelwereld is niet geladen.
+gui-previous: <brand>Vorige pagina</brand>
+gui-next: <brand>Volgende pagina</brand>
+gui-back: <brand>Terug</brand>
+gui-close: <error>Sluiten</error>
+gui-confirm: <green>Bevestigen</green>
+gui-cancel: <error>Annuleren</error>
+balance: 'Saldo: <accent><balance></accent>'
+balance-other: 'Saldo van <accent><player></accent>: <accent><balance></accent>'
+pay-sent: Je hebt <accent><amount></accent> naar <accent><player></accent> gestuurd.
+pay-received: <accent>+ <amount></accent> van <accent><player></accent>
+pay-confirm: <accent><amount></accent> naar <accent><player></accent> sturen? <green><click:run_command:'/pay
+  confirm'>[Bevestigen]</click></green> <muted>(30s)
+eco-give: '<accent><amount></accent> gegeven aan <accent><player></accent>. Nieuw
+  saldo: <accent><balance></accent>'
+eco-take: '<accent><amount></accent> afgenomen van <accent><player></accent>. Nieuw
+  saldo: <accent><balance></accent>'
+eco-set: Saldo van <accent><player></accent> ingesteld op <accent><balance></accent>.
+insufficient-funds: Onvoldoende saldo – je komt <amount> tekort.
+pay-self: Je kunt jezelf niet betalen.
+pay-minimum: Het kleinste bedrag dat je kunt sturen is <amount>.
+pay-nothing-to-confirm: Er is geen betaling om te bevestigen.
+player-unknown: <player> heeft geen rekening op deze server.
+currency-unknown: Valuta <currency> bestaat niet.
+log-empty: Geen transacties gevonden voor <player>.
+baltop-title: Top · <currency>
+baltop-lore: 'Saldo: <white><balance>'
+currency-button: <brand>Valuta</brand>
+currency-lore: |-
+  Getoond: <white><currency>
+
+  <accent>▸</accent> Klik om te wisselen
+log-title: Transacties · <player>
+log-lore: |-
+  Van: <white><from>
+  Naar: <white><to>
+  Bedrag: <white><amount>
+  Datum: <white><date>
+help-balance: Je saldo tonen
+help-pay: Geld naar een speler sturen
+help-baltop: De ranglijst openen
+help-eco: Saldo's geven, afnemen of instellen
+help-ultraeconomy: Help, herladen, versie, taal en transactielogboek

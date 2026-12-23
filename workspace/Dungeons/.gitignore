@@ -1,0 +1,15 @@
+# Maven build outputs
+**/target/
+**/dependency-reduced-pom.xml
+
+# IntelliJ IDEA & editors
+.idea/
+**/*.iml
+.vscode/
+
+# OS & local files
+.DS_Store
+Thumbs.db
+*.log
+*.env
+local.properties

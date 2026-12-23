@@ -1,0 +1,29 @@
+# ImpTowers Configuration
+
+# Void world used to paste and run instanced tower floors simultaneously
+dungeon-world: "imptowers_dungeons"
+
+# Horizontal spacing in blocks between simultaneous tower run slots
+instance-spacing: 512
+
+# Number of blocks pasted or cleared per tick when loading floors
+paste-blocks-per-tick: 4000
+
+# Countdown (seconds) after clearing a floor before automatically advancing
+floor-clear-auto-advance-seconds: 15
+
+# Maximum number of blocks allowed when copying a floor build with the wand
+max-selection-volume: 250000
+
+# Global special event settings (never triggers on Boss or Miniboss floors)
+events:
+  chance-percent: 20.0
+  double-hp-enabled: true
+  double-damage-enabled: true
+
+# Default lives for newly created towers (customizable per tower in the editor)
+defaults:
+  lives:
+    easy: 5
+    normal: 3
+    hard: 1

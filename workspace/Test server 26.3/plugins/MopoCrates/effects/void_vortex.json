@@ -1,0 +1,54 @@
+{
+  "id": "void_vortex",
+  "name": "Void Vortex",
+  "description": "Swirling dark portal vortex with tilted orbit rings",
+  "layers": [
+    {
+      "shape": "VORTEX",
+      "particle": "DUST",
+      "colorHex": "#7C3AED",
+      "colorEndHex": "#1E1B4B",
+      "dustSize": 0.62,
+      "radius": 1.32,
+      "height": 1.55,
+      "count": 10,
+      "speed": 0.04,
+      "yOffset": 0.12,
+      "intervalTicks": 6
+    },
+    {
+      "shape": "ORBIT_RINGS",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#D946EF",
+      "colorEndHex": "#3B0764",
+      "dustSize": 0.58,
+      "radius": 1.2,
+      "height": 0.9,
+      "count": 10,
+      "speed": 0.02,
+      "yOffset": 0.85,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "HALO",
+      "particle": "PORTAL",
+      "colorHex": "#C084FC",
+      "colorEndHex": "#7C3AED",
+      "dustSize": 0.6,
+      "radius": 0.85,
+      "height": 0.4,
+      "count": 4,
+      "speed": 0.04,
+      "yOffset": 0.45,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "BLOCK_PORTAL_TRIGGER",
+      "volume": 0.55,
+      "pitch": 1.4,
+      "delayTicks": 0
+    }
+  ]
+}

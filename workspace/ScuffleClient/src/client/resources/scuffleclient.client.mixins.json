@@ -1,0 +1,19 @@
+{
+	"required": true,
+	"package": "com.example.scuffleclient.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ExampleClientMixin",
+		"TitleScreenMixin",
+		"PauseScreenMixin",
+		"ClientBrandRetrieverMixin",
+		"MinecraftTitleMixin",
+		"IconSetMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

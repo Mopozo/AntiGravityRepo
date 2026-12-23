@@ -1,0 +1,198 @@
+id: trial_catacombs
+display-name: <gold><bold>Trial Catacombs
+description:
+- <gray>Procedurally connected vanilla Trial Chambers.
+- <gray>Explore rooms, loot scattered chests, defeat the boss!
+icon: TRIAL_KEY
+enabled: true
+floors:
+  floor_1:
+    display-name: <yellow>Floor I - Copper Corridors
+    floor-number: 1
+    icon: COPPER_BLOCK
+    min-rooms: 6
+    max-rooms: 10
+    max-depth: 5
+    max-party-size: 5
+    time-limit-seconds: 600
+    default-loot-pool: trial_floor_1
+    default-mob-pool: floor_1_mobs
+    boss-mob-id: breeze_warden
+    mob-spawn-chance: 0.85
+    mob-health-multiplier: 1.0
+    mob-damage-multiplier: 1.0
+    seal-block: TUFF_BRICKS
+    completion-commands: []
+    rooms:
+    - structure: minecraft:trial_chambers/chamber/chamber_1
+      display-name: Entrance Chamber
+      role: START
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/straight
+      display-name: Straight Hallway
+      role: CORRIDOR
+      weight: 18.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/left_corner
+      display-name: Left Corner
+      role: CORRIDOR
+      weight: 14.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/right_corner
+      display-name: Right Corner
+      role: CORRIDOR
+      weight: 14.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/encounter_1
+      display-name: Encounter I
+      role: NORMAL
+      weight: 16.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/encounter_2
+      display-name: Encounter II
+      role: NORMAL
+      weight: 14.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/chamber/chamber_2
+      display-name: Copper Arena
+      role: NORMAL
+      weight: 8.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/cache_1
+      display-name: Supply Cache
+      role: LOOT
+      weight: 12.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/rubble
+      display-name: Rubble Cap
+      role: DEAD_END
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/chamber/chamber_8
+      display-name: Boss Vault
+      role: BOSS
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+  floor_2:
+    display-name: <red>Floor II - Trial Sanctum
+    floor-number: 2
+    icon: OMINOUS_TRIAL_KEY
+    min-rooms: 9
+    max-rooms: 14
+    max-depth: 6
+    max-party-size: 5
+    time-limit-seconds: 600
+    default-loot-pool: trial_floor_2
+    default-mob-pool: floor_2_mobs
+    boss-mob-id: catacomb_knight
+    mob-spawn-chance: 0.95
+    mob-health-multiplier: 1.5
+    mob-damage-multiplier: 1.35
+    seal-block: TUFF_BRICKS
+    completion-commands: []
+    rooms:
+    - structure: minecraft:trial_chambers/chamber/chamber_1
+      display-name: Sanctum Gate
+      role: START
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/straight
+      display-name: Straight Hallway
+      role: CORRIDOR
+      weight: 15.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/left_corner
+      display-name: Left Corner
+      role: CORRIDOR
+      weight: 12.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/right_corner
+      display-name: Right Corner
+      role: CORRIDOR
+      weight: 12.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/encounter_1
+      display-name: Encounter I
+      role: NORMAL
+      weight: 14.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/encounter_2
+      display-name: Encounter II
+      role: NORMAL
+      weight: 14.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/encounter_3
+      display-name: Vertical Encounter
+      role: NORMAL
+      weight: 12.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/chamber/chamber_4
+      display-name: Trial Hall
+      role: NORMAL
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/chamber/chamber_8
+      display-name: Grand Vault
+      role: NORMAL
+      weight: 8.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/cache_1
+      display-name: Treasure Cache
+      role: LOOT
+      weight: 12.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/hallway/rubble
+      display-name: Rubble Cap
+      role: DEAD_END
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true
+    - structure: minecraft:trial_chambers/chamber/assembly
+      display-name: Sanctum Boss Arena
+      role: BOSS
+      weight: 10.0
+      min-count: 0
+      max-count: -1
+      allow-rotation: true

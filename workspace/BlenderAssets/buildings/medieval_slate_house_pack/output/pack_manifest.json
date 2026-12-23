@@ -1,0 +1,647 @@
+{
+  "pack": "medieval_slate_house_pack",
+  "count": 20,
+  "all_passed": true,
+  "houses": [
+    {
+      "index": 1,
+      "slug": "01_cozy_hearth_cottage",
+      "title": "Cozy Hearth Cottage",
+      "stories": "1-story",
+      "shape": "Compact Rectangle (E-W)",
+      "description": "Compact 1-story stone-and-plaster cottage with swept deepslate roof, stone entry stoop, West hearth chimney, and centered front dormer.",
+      "dimensions_whd": [
+        15,
+        20,
+        13
+      ],
+      "min_xyz": [
+        -7,
+        0,
+        -6
+      ],
+      "max_xyz": [
+        7,
+        19,
+        6
+      ],
+      "blocks": 1092,
+      "states": 59,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/01_cozy_hearth_cottage.json.gz",
+      "schem_file": "schematics/01_cozy_hearth_cottage.schem",
+      "litematic_file": "schematics/01_cozy_hearth_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 2,
+      "slug": "02_gable_front_cottage",
+      "title": "Gable-Front Cottage",
+      "stories": "1-story",
+      "shape": "Narrow Deep Rectangle (N-S)",
+      "description": "Narrow street-facing 1-story cottage with ornate front stone bargeboard gable, arched attic window, front stoop, and East stone chimney.",
+      "dimensions_whd": [
+        13,
+        20,
+        17
+      ],
+      "min_xyz": [
+        -6,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        6,
+        19,
+        8
+      ],
+      "blocks": 1157,
+      "states": 56,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/02_gable_front_cottage.json.gz",
+      "schem_file": "schematics/02_gable_front_cottage.schem",
+      "litematic_file": "schematics/02_gable_front_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 3,
+      "slug": "03_longhouse_cottage",
+      "title": "Twin-Dormer Longhouse",
+      "stories": "1-story",
+      "shape": "Wide Longhouse (E-W)",
+      "description": "Wide 1-story medieval longhouse with projecting gabled front portico, twin symmetric roof dormers, rear stone chimney, and East firewood lean-to.",
+      "dimensions_whd": [
+        21,
+        20,
+        13
+      ],
+      "min_xyz": [
+        -10,
+        0,
+        -6
+      ],
+      "max_xyz": [
+        10,
+        19,
+        6
+      ],
+      "blocks": 1565,
+      "states": 64,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/03_longhouse_cottage.json.gz",
+      "schem_file": "schematics/03_longhouse_cottage.schem",
+      "litematic_file": "schematics/03_longhouse_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 4,
+      "slug": "04_l_wing_cottage",
+      "title": "L-Wing Garden Cottage",
+      "stories": "1-story",
+      "shape": "L-Shaped (1-Story)",
+      "description": "Charming 1-story L-shaped cottage featuring a mitered hall + cross-wing swept slate roof, covered SW corner porch, front dormer, and West chimney.",
+      "dimensions_whd": [
+        19,
+        20,
+        17
+      ],
+      "min_xyz": [
+        -9,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        9,
+        19,
+        9
+      ],
+      "blocks": 1749,
+      "states": 61,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/04_l_wing_cottage.json.gz",
+      "schem_file": "schematics/04_l_wing_cottage.schem",
+      "litematic_file": "schematics/04_l_wing_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 5,
+      "slug": "05_t_gable_cottage",
+      "title": "Triple-Gable T-Cottage",
+      "stories": "1-story",
+      "shape": "T-Shaped Triple-Gable",
+      "description": "1-story T-shaped cottage with three stone-trimmed gables meeting in clean 45-degree mitered valleys, projecting South entry stoop, and rear chimney.",
+      "dimensions_whd": [
+        19,
+        20,
+        17
+      ],
+      "min_xyz": [
+        -9,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        9,
+        19,
+        8
+      ],
+      "blocks": 1645,
+      "states": 63,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/05_t_gable_cottage.json.gz",
+      "schem_file": "schematics/05_t_gable_cottage.schem",
+      "litematic_file": "schematics/05_t_gable_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 6,
+      "slug": "06_catslide_saltbox_cottage",
+      "title": "Catslide Saltbox Cottage",
+      "stories": "1-story",
+      "shape": "Asymmetric Saltbox / Catslide",
+      "description": "Authentic medieval 1-story saltbox cottage with a steep front slate slope and a long sweeping rear catslide roof, covered front porch, front dormer, and West chimney.",
+      "dimensions_whd": [
+        17,
+        20,
+        15
+      ],
+      "min_xyz": [
+        -8,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        8,
+        19,
+        7
+      ],
+      "blocks": 1356,
+      "states": 58,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/06_catslide_saltbox_cottage.json.gz",
+      "schem_file": "schematics/06_catslide_saltbox_cottage.schem",
+      "litematic_file": "schematics/06_catslide_saltbox_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 7,
+      "slug": "07_jerkinhead_cottage",
+      "title": "Clipped-Gable Jerkinhead Cottage",
+      "stories": "1-story",
+      "shape": "Half-Hipped Jerkinhead",
+      "description": "Wide 1-story Tudor-style cottage topped with a clipped half-hipped (jerkinhead) swept slate roof, timber-framed plaster walls, front & rear dormers, and East chimney.",
+      "dimensions_whd": [
+        18,
+        21,
+        15
+      ],
+      "min_xyz": [
+        -8,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        9,
+        20,
+        7
+      ],
+      "blocks": 1599,
+      "states": 60,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/07_jerkinhead_cottage.json.gz",
+      "schem_file": "schematics/07_jerkinhead_cottage.schem",
+      "litematic_file": "schematics/07_jerkinhead_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 8,
+      "slug": "08_courtyard_cottage",
+      "title": "Courtyard Alcove Cottage",
+      "stories": "1-story",
+      "shape": "U-Shaped Courtyard (1-Story)",
+      "description": "Cozy 1-story U-shaped cottage whose twin projecting front gables frame a paved stone entry alcove, anchored by a rear stone hearth chimney.",
+      "dimensions_whd": [
+        19,
+        20,
+        17
+      ],
+      "min_xyz": [
+        -9,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        9,
+        19,
+        8
+      ],
+      "blocks": 1827,
+      "states": 59,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/08_courtyard_cottage.json.gz",
+      "schem_file": "schematics/08_courtyard_cottage.schem",
+      "litematic_file": "schematics/08_courtyard_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 9,
+      "slug": "09_stone_crofter_cottage",
+      "title": "Stone Crofter & Shed",
+      "stories": "1-story",
+      "shape": "Stone Masonry + West Lean-To",
+      "description": "Sturdy all-stone 1-story crofter's cottage with plaster gable peaks, projecting front portico, attached West slate-roofed workshop shed, front dormer, and East chimney.",
+      "dimensions_whd": [
+        17,
+        20,
+        13
+      ],
+      "min_xyz": [
+        -7,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        9,
+        19,
+        5
+      ],
+      "blocks": 1247,
+      "states": 61,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/09_stone_crofter_cottage.json.gz",
+      "schem_file": "schematics/09_stone_crofter_cottage.schem",
+      "litematic_file": "schematics/09_stone_crofter_cottage.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 10,
+      "slug": "10_narrow_townhouse",
+      "title": "Narrow Street Townhouse",
+      "stories": "2-story",
+      "shape": "Tall Narrow Rectangle (N-S)",
+      "description": "Compact tall 2-story medieval townhouse built for dense village lanes, with a steep street-facing stone-trimmed gable, entry stoop, rear chimney, and West-wall staircase.",
+      "dimensions_whd": [
+        13,
+        25,
+        17
+      ],
+      "min_xyz": [
+        -6,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        6,
+        24,
+        8
+      ],
+      "blocks": 1530,
+      "states": 61,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/10_narrow_townhouse.json.gz",
+      "schem_file": "schematics/10_narrow_townhouse.schem",
+      "litematic_file": "schematics/10_narrow_townhouse.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 11,
+      "slug": "11_oriel_townhouse",
+      "title": "Oriel Bay Townhouse",
+      "stories": "2-story",
+      "shape": "Wide Street Townhouse + Oriel",
+      "description": "Street-facing 2-story merchant townhouse combining an offset SW stone entry stoop with a signature 2nd-floor cantilevered South Oriel Bay window and West chimney.",
+      "dimensions_whd": [
+        17,
+        28,
+        18
+      ],
+      "min_xyz": [
+        -8,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        8,
+        27,
+        9
+      ],
+      "blocks": 2124,
+      "states": 66,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/11_oriel_townhouse.json.gz",
+      "schem_file": "schematics/11_oriel_townhouse.schem",
+      "litematic_file": "schematics/11_oriel_townhouse.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 12,
+      "slug": "12_classic_hall_house",
+      "title": "Full-Porch Hall House",
+      "stories": "2-story",
+      "shape": "Wide Hall + Full Front Porch",
+      "description": "Balanced 2-story village hall house with a full-width covered timber front porch, connected railings, twin South dormers, rear dormer, and West tapered stone chimney.",
+      "dimensions_whd": [
+        19,
+        25,
+        14
+      ],
+      "min_xyz": [
+        -9,
+        0,
+        -6
+      ],
+      "max_xyz": [
+        9,
+        24,
+        7
+      ],
+      "blocks": 1985,
+      "states": 67,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/12_classic_hall_house.json.gz",
+      "schem_file": "schematics/12_classic_hall_house.schem",
+      "litematic_file": "schematics/12_classic_hall_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 13,
+      "slug": "13_l_shaped_village_house",
+      "title": "Aethelgard L-Shaped House",
+      "stories": "2-story",
+      "shape": "L-Shaped (SE Wing + Oriel)",
+      "description": "Standalone 2-story L-shaped village house featuring a Hall + Cross-Wing swept slate roof, covered SW nook porch, South cantilevered Oriel Bay, 3 dormers, and West chimney.",
+      "dimensions_whd": [
+        21,
+        25,
+        18
+      ],
+      "min_xyz": [
+        -10,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        10,
+        24,
+        9
+      ],
+      "blocks": 2638,
+      "states": 70,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/13_l_shaped_village_house.json.gz",
+      "schem_file": "schematics/13_l_shaped_village_house.schem",
+      "litematic_file": "schematics/13_l_shaped_village_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 14,
+      "slug": "14_mirrored_l_balcony_house",
+      "title": "Corner-Balcony L-House",
+      "stories": "2-story",
+      "shape": "Mirrored L-Shape + 2F Balcony",
+      "description": "Mirrored 2-story L-shaped house with a projecting SW gable wing, SE covered entry loggia crowned by a walkable 2nd-story timber corner balcony, rear dormer, and East chimney.",
+      "dimensions_whd": [
+        21,
+        25,
+        17
+      ],
+      "min_xyz": [
+        -10,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        10,
+        24,
+        8
+      ],
+      "blocks": 2590,
+      "states": 68,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/14_mirrored_l_balcony_house.json.gz",
+      "schem_file": "schematics/14_mirrored_l_balcony_house.schem",
+      "litematic_file": "schematics/14_mirrored_l_balcony_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 15,
+      "slug": "15_t_shaped_merchant_house",
+      "title": "T-Gable Merchant House",
+      "stories": "2-story",
+      "shape": "T-Shaped Triple-Gable (2-Story)",
+      "description": "Prominent 2-story T-shaped merchant house with three matching pale-stone gables, ground stone stoop crowned by a 2nd-story cantilevered South Oriel Bay, rear dormers, and North chimney.",
+      "dimensions_whd": [
+        21,
+        25,
+        18
+      ],
+      "min_xyz": [
+        -10,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        10,
+        24,
+        9
+      ],
+      "blocks": 2452,
+      "states": 67,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/15_t_shaped_merchant_house.json.gz",
+      "schem_file": "schematics/15_t_shaped_merchant_house.schem",
+      "litematic_file": "schematics/15_t_shaped_merchant_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 16,
+      "slug": "16_split_level_wing_house",
+      "title": "Split-Height Artisan House",
+      "stories": "2+1-story",
+      "shape": "Split-Level (2F Main + 1F Wing)",
+      "description": "Asymmetric split-height village house pairing a tall 2-story N-S main dwelling and gabled portico with a lower 1-story East workshop wing, dormer, and West chimney.",
+      "dimensions_whd": [
+        21,
+        26,
+        15
+      ],
+      "min_xyz": [
+        -9,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        11,
+        25,
+        7
+      ],
+      "blocks": 2085,
+      "states": 67,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/16_split_level_wing_house.json.gz",
+      "schem_file": "schematics/16_split_level_wing_house.schem",
+      "litematic_file": "schematics/16_split_level_wing_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 17,
+      "slug": "17_corner_turret_house",
+      "title": "Spire-Turret Townhouse",
+      "stories": "2-story",
+      "shape": "Hall + Square Spire Turret",
+      "description": "Storybook 2-story medieval house anchored by a square SW stone-and-timber corner turret crowned with a steep concave deepslate spire, covered entry porch, front dormer, and East chimney.",
+      "dimensions_whd": [
+        19,
+        30,
+        14
+      ],
+      "min_xyz": [
+        -9,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        9,
+        29,
+        6
+      ],
+      "blocks": 2036,
+      "states": 67,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/17_corner_turret_house.json.gz",
+      "schem_file": "schematics/17_corner_turret_house.schem",
+      "litematic_file": "schematics/17_corner_turret_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 18,
+      "slug": "18_gambrel_guild_house",
+      "title": "Gambrel Guild House",
+      "stories": "2-story",
+      "shape": "Double-Pitched Gambrel (N-S)",
+      "description": "2-story medieval guild/inn-style house featuring a broad double-angled gambrel swept slate roof, recessed front portico, East & West roof dormers, and rear stone chimney.",
+      "dimensions_whd": [
+        17,
+        27,
+        15
+      ],
+      "min_xyz": [
+        -8,
+        0,
+        -7
+      ],
+      "max_xyz": [
+        8,
+        26,
+        7
+      ],
+      "blocks": 1987,
+      "states": 66,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/18_gambrel_guild_house.json.gz",
+      "schem_file": "schematics/18_gambrel_guild_house.schem",
+      "litematic_file": "schematics/18_gambrel_guild_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 19,
+      "slug": "19_u_courtyard_manor",
+      "title": "Twin-Gable Courtyard Manor",
+      "stories": "2-story",
+      "shape": "U-Shaped Courtyard (2-Story)",
+      "description": "Grand 2-story U-shaped village manor with two projecting front gable wings framing a paved stone courtyard, central recessed doorway, front & rear dormers, and North chimney.",
+      "dimensions_whd": [
+        23,
+        25,
+        17
+      ],
+      "min_xyz": [
+        -11,
+        0,
+        -8
+      ],
+      "max_xyz": [
+        11,
+        24,
+        8
+      ],
+      "blocks": 3098,
+      "states": 67,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/19_u_courtyard_manor.json.gz",
+      "schem_file": "schematics/19_u_courtyard_manor.schem",
+      "litematic_file": "schematics/19_u_courtyard_manor.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    },
+    {
+      "index": 20,
+      "slug": "20_cruciform_elder_house",
+      "title": "Cruciform Elder's Manor",
+      "stories": "2-story",
+      "shape": "Cruciform 4-Gable (+ Cross)",
+      "description": "Landmark 2-story cruciform medieval house with four matching stone-trimmed gables meeting in crisp cross-valleys, South entry stoop, cantilevered East Oriel Bay, and West chimney.",
+      "dimensions_whd": [
+        22,
+        25,
+        21
+      ],
+      "min_xyz": [
+        -10,
+        0,
+        -10
+      ],
+      "max_xyz": [
+        11,
+        24,
+        10
+      ],
+      "blocks": 2717,
+      "states": 68,
+      "conversion_ok": true,
+      "hygiene_ok": true,
+      "voxel_file": "voxels/20_cruciform_elder_house.json.gz",
+      "schem_file": "schematics/20_cruciform_elder_house.schem",
+      "litematic_file": "schematics/20_cruciform_elder_house.litematic",
+      "schem_verified": true,
+      "litematic_verified": true
+    }
+  ]
+}

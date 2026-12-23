@@ -1,0 +1,17 @@
+id: floor2
+display-name: floor2
+is-boss: false
+entity-type: VINDICATOR
+max-health: 120.0
+attack-damage: 9.0
+movement-speed: 0.0
+glowing: true
+show-boss-bar: true
+equipment:
+  helmet: ''
+  chestplate: ''
+  leggings: ''
+  boots: ''
+  main-hand: ''
+  off-hand: ''
+potion-effects: []

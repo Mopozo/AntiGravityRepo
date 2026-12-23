@@ -1,0 +1,41 @@
+{
+  "id": "frost_halo",
+  "name": "Frost Halo",
+  "description": "Chilled snowflake crown and crisp icy ring",
+  "layers": [
+    {
+      "shape": "CROWN",
+      "particle": "SNOWFLAKE",
+      "colorHex": "#E0F2FE",
+      "colorEndHex": "#38BDF8",
+      "dustSize": 0.6,
+      "radius": 1.12,
+      "height": 0.65,
+      "count": 8,
+      "speed": 0.03,
+      "yOffset": 1.05,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "RING",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#E0F2FE",
+      "colorEndHex": "#0284C7",
+      "dustSize": 0.6,
+      "radius": 1.22,
+      "height": 0.2,
+      "count": 10,
+      "speed": 0.02,
+      "yOffset": 0.14,
+      "intervalTicks": 6
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "BLOCK_GLASS_BREAK",
+      "volume": 0.7,
+      "pitch": 1.5,
+      "delayTicks": 0
+    }
+  ]
+}

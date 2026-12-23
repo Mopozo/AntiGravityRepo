@@ -1,0 +1,9 @@
+name: log
+chance: 1.0
+tier: common
+baseRarityLuck: 0.0
+genItem: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZ+YHZ+Tn87MwJqcX5pXwsDAwMgAALtXIrA6AAAA
+dropItem: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZ+YHZ+Tn87MwJqcX5pXwsDAwMgAALtXIrA6AAAA
+dropValue: 0.0
+dropIntervalSeconds: 5
+baseDropAmount: 1

@@ -1,0 +1,17 @@
+id: floor3
+display-name: floor3
+is-boss: true
+entity-type: WITHER_SKELETON
+max-health: 250.0
+attack-damage: 14.0
+movement-speed: 0.0
+glowing: true
+show-boss-bar: true
+equipment:
+  helmet: ''
+  chestplate: ''
+  leggings: ''
+  boots: ''
+  main-hand: ''
+  off-hand: ''
+potion-effects: []

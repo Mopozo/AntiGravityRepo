@@ -1,0 +1,54 @@
+{
+  "id": "celestial_burst",
+  "name": "Celestial Burst",
+  "description": "Golden star shockwave and firework burst",
+  "layers": [
+    {
+      "shape": "STAR",
+      "particle": "DUST",
+      "colorHex": "#FFE066",
+      "colorEndHex": "#FFFFFF",
+      "dustSize": 0.75,
+      "radius": 1.45,
+      "height": 0.3,
+      "count": 14,
+      "speed": 0.03,
+      "yOffset": 1.15,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "SHOCKWAVE",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#FFE066",
+      "colorEndHex": "#F59E0B",
+      "dustSize": 0.75,
+      "radius": 1.9,
+      "height": 0.2,
+      "count": 12,
+      "speed": 0.04,
+      "yOffset": 0.25,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "BURST",
+      "particle": "FIREWORK",
+      "colorHex": "#FFE066",
+      "colorEndHex": "#FF6B6B",
+      "dustSize": 0.75,
+      "radius": 1.4,
+      "height": 1.2,
+      "count": 12,
+      "speed": 0.18,
+      "yOffset": 1.1,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "UI_TOAST_CHALLENGE_COMPLETE",
+      "volume": 0.9,
+      "pitch": 1.0,
+      "delayTicks": 0
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+pools:
+  trial_floor_1:
+    display-name: <yellow>Trial Floor I Loot
+    min-rolls: 4
+    max-rolls: 7
+    vanilla-scatter: true
+    split-stacks: true
+    entries:
+      iron_ingot:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxefmZeeX8LMwJqcX5pXwsDAwMgAAGIzy989AAAA
+        min-amount: 2
+        max-amount: 8
+        weight: 25.0
+        chance: 1.0
+      gold_ingot:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilZ6fkxKfmZeeX8LMwJqcX5pXwsDAwMgAAGK7jkU9AAAA
+        min-amount: 2
+        max-amount: 6
+        weight: 18.0
+        chance: 1.0
+      copper_ingot:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZxfUJBaFJ+Zl55fwszAmpxfmlfCwMDAyAAAA0kFaj8AAAA=
+        min-amount: 4
+        max-amount: 12
+        weight: 22.0
+        chance: 1.0
+      cooked_beef:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilZyfn52aEp+UmprGzMCanF+aV8LAwMDIAACGNYiFPgAAAA==
+        min-amount: 2
+        max-amount: 6
+        weight: 20.0
+        chance: 1.0
+      arrow:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwsCfm5mXmlyUmFZilVhUlF/OzMCanF+aV8LAwMDIAABQP4gtOAAAAA==
+        min-amount: 6
+        max-amount: 16
+        weight: 18.0
+        chance: 1.0
+      golden_apple:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZ6fk5KaF59YUJCTyszAmpxfmlfCwMDAyAAA4Zaz5j8AAAA=
+        min-amount: 1
+        max-amount: 2
+        weight: 8.0
+        chance: 0.75
+      emerald:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZqbWpSYk8LMwJqcX5pXwsDAwMgAAHhpmEY6AAAA
+        min-amount: 1
+        max-amount: 5
+        weight: 14.0
+        chance: 0.9
+      diamond:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZKZmJufl8LMwJqcX5pXwsDAwMgAAEhl6Jg6AAAA
+        min-amount: 1
+        max-amount: 2
+        weight: 5.0
+        chance: 0.55
+      iron_sword:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZilVmUnxdfXJ5flMLMwJqcX5pXwsDAwMgAADX5xzg9AAAA
+        min-amount: 1
+        max-amount: 1
+        weight: 6.0
+        chance: 0.8
+  trial_floor_2:
+    display-name: <red>Trial Floor II Loot
+    min-rolls: 5
+    max-rolls: 9
+    vanilla-scatter: true
+    split-stacks: true
+    entries:
+      diamond:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZKZmJufl8LMwJqcX5pXwsDAwMgAAEhl6Jg6AAAA
+        min-amount: 1
+        max-amount: 4
+        weight: 16.0
+        chance: 0.9
+      emerald:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCYm5mXmlyUmFZilZqbWpSYk8LMwJqcX5pXwsDAwMgAAHhpmEY6AAAA
+        min-amount: 3
+        max-amount: 9
+        weight: 20.0
+        chance: 1.0
+      golden_apple:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZ6fk5KaF59YUJCTyszAmpxfmlfCwMDAyAAA4Zaz5j8AAAA=
+        min-amount: 1
+        max-amount: 3
+        weight: 14.0
+        chance: 0.85
+      wind_charge:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZiVZ6ZlxKfnJFYlJ7KzMCanF+aV8LAwMDIAABCemvMPgAAAA==
+        min-amount: 4
+        max-amount: 12
+        weight: 18.0
+        chance: 1.0
+      trial_key:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCcm5mXmlyUmFZiVVKUmZgTn51ayczAmpxfmlfCwMDAyAAA7o3CQDwAAAA=
+        min-amount: 1
+        max-amount: 1
+        weight: 6.0
+        chance: 0.6
+      enchanted_golden_apple:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwqCQm5mXmlyUmFZilZqXnJGYV5KaEp+en5OSmhefWFCQk8rMwJqcX5pXwsDAwMgAACAyCKdJAAAA
+        min-amount: 1
+        max-amount: 1
+        weight: 2.0
+        chance: 0.35
+      diamond_sword:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZilZKZmJuflxJfXJ5flMLMwJqcX5pXwsDAwMgAACGX8UJAAAAA
+        min-amount: 1
+        max-amount: 1
+        weight: 4.0
+        chance: 0.5
+      experience_bottle:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCdm5mXmlyUmFZilVpRkFqUmZqXnBqflF9SkpPKzMCanF+aV8LAwMDIAAC0gjR6RAAAAA==
+        min-amount: 3
+        max-amount: 10
+        weight: 18.0
+        chance: 1.0

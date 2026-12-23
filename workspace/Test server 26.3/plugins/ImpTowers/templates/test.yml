@@ -1,0 +1,12 @@
+id: test
+display-name: test
+size-x: 11
+size-y: 9
+size-z: 17
+source-world: world
+origin-x: 1339
+origin-y: 63
+origin-z: -909
+player-spawn: 5.5,1.5,8.5,0.0,0.0
+boss-spawn: 5.5,1.5,8.5,0.0,0.0
+mob-spawns: []

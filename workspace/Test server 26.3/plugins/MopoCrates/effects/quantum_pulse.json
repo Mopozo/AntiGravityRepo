@@ -1,0 +1,41 @@
+{
+  "id": "quantum_pulse",
+  "name": "Quantum Pulse",
+  "description": "Orbital cyan energy rings with spark halo",
+  "layers": [
+    {
+      "shape": "ORBIT_RINGS",
+      "particle": "DUST",
+      "colorHex": "#00E5FF",
+      "colorEndHex": "#38BDF8",
+      "dustSize": 0.58,
+      "radius": 1.25,
+      "height": 0.9,
+      "count": 12,
+      "speed": 0.02,
+      "yOffset": 0.85,
+      "intervalTicks": 6
+    },
+    {
+      "shape": "RING",
+      "particle": "ELECTRIC_SPARK",
+      "colorHex": "#7DD3FC",
+      "colorEndHex": "#FFFFFF",
+      "dustSize": 0.6,
+      "radius": 1.1,
+      "height": 0.2,
+      "count": 6,
+      "speed": 0.04,
+      "yOffset": 0.2,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "BLOCK_BEACON_POWER_SELECT",
+      "volume": 0.8,
+      "pitch": 1.25,
+      "delayTicks": 0
+    }
+  ]
+}

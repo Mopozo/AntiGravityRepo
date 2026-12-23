@@ -1,0 +1,89 @@
+{
+  "id": "royal_crate",
+  "displayName": "<gold><bold>Royal Crate",
+  "description": "Gilded marble chest overflowing with royal treasure.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "TRIPWIRE_HOOK",
+  "keyDisplayName": "<gold><bold>Royal Crate Key",
+  "keyLore": [
+    "<gray>Use at a <gold>Royal Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<gold><bold>ROYAL CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "royal_chest",
+  "idleEffectId": "golden_aura",
+  "openEffectId": "arcane_helix",
+  "winEffectId": "celestial_burst",
+  "animationId": "classic_lift_spin",
+  "rewards": [
+    {
+      "id": "r_diamonds",
+      "displayName": "<aqua>Diamond Bundle",
+      "material": "DIAMOND",
+      "amount": 8,
+      "weight": 40.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "r_emeralds",
+      "displayName": "<green>Emerald Cache",
+      "material": "EMERALD",
+      "amount": 16,
+      "weight": 35.0,
+      "rarityColor": "#4ADE80",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "r_gapples",
+      "displayName": "<gold>Golden Apples",
+      "material": "GOLDEN_APPLE",
+      "amount": 6,
+      "weight": 18.0,
+      "rarityColor": "#FFD166",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "r_star",
+      "displayName": "<light_purple><bold>Nether Star",
+      "material": "NETHER_STAR",
+      "amount": 1,
+      "weight": 5.0,
+      "rarityColor": "#E879F9",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "r_god",
+      "displayName": "<gold><bold>Enchanted Golden Apple",
+      "material": "ENCHANTED_GOLDEN_APPLE",
+      "amount": 2,
+      "weight": 2.0,
+      "rarityColor": "#F59E0B",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

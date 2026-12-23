@@ -1,0 +1,14 @@
+name: MopoCrates
+version: '${project.version}'
+main: com.mopo.crates.MopoCratesPlugin
+api-version: '26.3'
+depend: [AgentLib]
+softdepend: [MopoEssentialsPlugin]
+description: Fully customizable crates plugin with Display Entity models, custom animations, effects, and MopoEssentials Crate Studio integration.
+permissions:
+  mopocrates.use:
+    description: Allows opening crates and viewing crate previews and virtual keys.
+    default: true
+  mopocrates.admin:
+    description: Allows managing crates, models, effects, animations, keys, and using Crate Studio bridge.
+    default: op

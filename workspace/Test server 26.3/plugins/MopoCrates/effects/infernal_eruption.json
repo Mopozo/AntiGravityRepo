@@ -1,0 +1,54 @@
+{
+  "id": "infernal_eruption",
+  "name": "Infernal Eruption",
+  "description": "Flame tornado, ember shockwave, and soul pillars",
+  "layers": [
+    {
+      "shape": "TORNADO",
+      "particle": "FLAME",
+      "colorHex": "#FF4500",
+      "colorEndHex": "#FFD166",
+      "dustSize": 0.6,
+      "radius": 1.05,
+      "height": 1.65,
+      "count": 10,
+      "speed": 0.04,
+      "yOffset": 0.12,
+      "intervalTicks": 6
+    },
+    {
+      "shape": "SHOCKWAVE",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#FF4500",
+      "colorEndHex": "#FFD166",
+      "dustSize": 0.65,
+      "radius": 1.55,
+      "height": 0.2,
+      "count": 10,
+      "speed": 0.03,
+      "yOffset": 0.15,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "PILLARS",
+      "particle": "SOUL_FIRE_FLAME",
+      "colorHex": "#38BDF8",
+      "colorEndHex": "#FF6B2B",
+      "dustSize": 0.6,
+      "radius": 1.15,
+      "height": 1.55,
+      "count": 8,
+      "speed": 0.02,
+      "yOffset": 0.1,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "ENTITY_BLAZE_SHOOT",
+      "volume": 0.85,
+      "pitch": 0.85,
+      "delayTicks": 0
+    }
+  ]
+}

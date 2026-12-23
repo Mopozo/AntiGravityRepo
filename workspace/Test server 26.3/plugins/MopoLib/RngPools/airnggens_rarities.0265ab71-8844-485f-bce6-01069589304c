@@ -1,0 +1,13 @@
+'name:': airnggens_rarities
+'uuid:': 0265ab71-8844-485f-bce6-01069589304c
+'typeID:': STRING
+Hashmap:
+  '0':
+    Key: normal
+    Value: 80.0
+  '1':
+    Key: rainbow
+    Value: 5.0
+  '2':
+    Key: golden
+    Value: 15.0

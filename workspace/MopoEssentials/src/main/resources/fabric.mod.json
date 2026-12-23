@@ -1,0 +1,42 @@
+{
+	"schemaVersion": 1,
+	"id": "mopoessentials",
+	"version": "${version}",
+	"name": "MopoEssentials",
+	"description": "MopoEssentials Dark Studio Suite: Item Editor, Birdflop RGB/Gradients, Item Vault, FL-Style Sound Studio, and Paper/Spigot plugin bridge.",
+	"authors": [
+		"Mopo"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "All-Rights-Reserved",
+	"icon": "assets/mopoessentials/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.mopo.essentials.MopoEssentials"
+		],
+		"client": [
+			"com.mopo.essentials.client.MopoEssentialsClient"
+		]
+	},
+	"mixins": [
+		"mopoessentials.mixins.json",
+		{
+			"config": "mopoessentials.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": [
+			"~26.2",
+			"~26.3"
+		],
+		"java": ">=25",
+		"fabric-api": "*",
+		"mopofabriclib": ">=1.0.0"
+	}
+}

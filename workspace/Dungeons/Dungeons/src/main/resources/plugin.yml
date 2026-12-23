@@ -1,0 +1,13 @@
+name: Dungeons
+version: '${project.version}'
+main: mopo.dungeons.DungeonsPlugin
+api-version: '26.3'
+depend: [AgentLib]
+description: Shared Dungeons plugin for Paper 26.3
+permissions:
+  dungeons.use:
+    description: Access player dungeon commands
+    default: true
+  dungeons.admin:
+    description: Access admin dungeon commands and reload
+    default: op

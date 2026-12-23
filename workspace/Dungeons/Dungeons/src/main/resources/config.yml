@@ -1,0 +1,15 @@
+# ============================================================================
+# Dungeons Master Configuration
+# MULTI-AI RULE: Add new feature sections additively under 'features:'.
+# Never delete or rename existing keys added by another contributor/AI.
+# ============================================================================
+
+general:
+  prefix: "<dark_gray>[<gold>Dungeons</gold>]</dark_gray> "
+  debug: false
+
+storage:
+  autosave-interval-seconds: 300
+
+features:
+  # Add per-feature configuration blocks below (e.g., features.<feature_id>: ...)

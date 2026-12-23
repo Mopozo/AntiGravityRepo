@@ -1,0 +1,57 @@
+no-permission: You don't have permission to do that.
+player-only: Only players can use this command.
+player-not-found: Player <player> is not online.
+usage: 'Usage: <usage>'
+invalid-number: <value> is not a valid number.
+reloaded: Configuration reloaded.
+version: Running version <accent><version></accent>.
+language-current: 'Default language: <accent><language></accent>'
+language-set: Default language set to <accent><language></accent>.
+language-unknown: 'Unknown language. Available: <languages>'
+teleport-warmup: Teleporting in <accent><time></accent> – don't move!
+teleport-cancelled: Teleport cancelled because you moved or took damage.
+cooldown: Please wait another <time>.
+not-enough-money: You need <amount> for that.
+world-missing: The target world is not loaded.
+gui-previous: <brand>Previous page</brand>
+gui-next: <brand>Next page</brand>
+gui-back: <brand>Back</brand>
+gui-close: <error>Close</error>
+gui-confirm: <green>Confirm</green>
+gui-cancel: <error>Cancel</error>
+balance: 'Balance: <accent><balance></accent>'
+balance-other: 'Balance of <accent><player></accent>: <accent><balance></accent>'
+pay-sent: You sent <accent><amount></accent> to <accent><player></accent>.
+pay-received: <accent>+ <amount></accent> from <accent><player></accent>
+pay-confirm: Send <accent><amount></accent> to <accent><player></accent>? <green><click:run_command:'/pay
+  confirm'>[Confirm]</click></green> <muted>(30s)
+eco-give: 'Gave <accent><amount></accent> to <accent><player></accent>. New balance:
+  <accent><balance></accent>'
+eco-take: 'Took <accent><amount></accent> from <accent><player></accent>. New balance:
+  <accent><balance></accent>'
+eco-set: Balance of <accent><player></accent> set to <accent><balance></accent>.
+insufficient-funds: Insufficient funds – you're missing <amount>.
+pay-self: You can't pay yourself.
+pay-minimum: The smallest amount you can send is <amount>.
+pay-nothing-to-confirm: There is no payment to confirm.
+player-unknown: <player> has no account on this server.
+currency-unknown: Currency <currency> doesn't exist.
+log-empty: No transactions found for <player>.
+baltop-title: Top · <currency>
+baltop-lore: 'Balance: <white><balance>'
+currency-button: <brand>Currency</brand>
+currency-lore: |-
+  Showing: <white><currency>
+
+  <accent>▸</accent> Click to switch
+log-title: Transactions · <player>
+log-lore: |-
+  From: <white><from>
+  To: <white><to>
+  Amount: <white><amount>
+  Date: <white><date>
+help-balance: Show your balance
+help-pay: Send money to a player
+help-baltop: Open the leaderboard
+help-eco: Give, take or set balances
+help-ultraeconomy: Help, reload, version, language and transaction log

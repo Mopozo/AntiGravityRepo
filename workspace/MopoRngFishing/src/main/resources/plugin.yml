@@ -1,0 +1,33 @@
+name: MopoRngFishing
+version: '${project.version}'
+main: mopo.mopoRngFishing.MopoRngFishing
+api-version: '26.3'
+depend: [AgentLib]
+softdepend: [Vault]
+description: Custom RNG fishing system with loot editor GUI, mutations, rod skill tree, rings, and rebirths.
+
+permissions:
+  moporngfishing.use:
+    description: Allows using player fishing commands and menus.
+    default: true
+  moporngfishing.rings:
+    description: Allows opening the /rings GUI.
+    default: true
+  moporngfishing.skills:
+    description: Allows opening the fishing rod skill tree GUI.
+    default: true
+  moporngfishing.rebirth:
+    description: Allows using the rebirth system.
+    default: true
+  moporngfishing.sell:
+    description: Allows selling caught fishing drops.
+    default: true
+  moporngfishing.admin:
+    description: Allows all MopoRngFishing admin commands and loot pool editor.
+    default: op
+  moporngfishing.admin.setring:
+    description: Allows creating and editing custom rings with /setring.
+    default: op
+  moporngfishing.admin.setrod:
+    description: Allows converting fishing rods into MopoRngFishing rods with /setrod.
+    default: op

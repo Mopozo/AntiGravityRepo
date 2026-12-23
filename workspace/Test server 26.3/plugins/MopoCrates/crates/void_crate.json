@@ -1,0 +1,89 @@
+{
+  "id": "void_crate",
+  "displayName": "<dark_purple><bold>Void Crate",
+  "description": "Ender monolith channeling dark dimensional energy.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "ENDER_EYE",
+  "keyDisplayName": "<dark_purple><bold>Void Key",
+  "keyLore": [
+    "<gray>Use at a <dark_purple>Void Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<dark_purple><bold>VOID CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "void_obelisk",
+  "idleEffectId": "void_vortex",
+  "openEffectId": "void_vortex",
+  "winEffectId": "shadow_eclipse",
+  "animationId": "void_implosion",
+  "rewards": [
+    {
+      "id": "v_pearls",
+      "displayName": "<dark_aqua>Ender Pearls",
+      "material": "ENDER_PEARL",
+      "amount": 16,
+      "weight": 35.0,
+      "rarityColor": "#14B8A6",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "v_obs",
+      "displayName": "<dark_purple>Crying Obsidian",
+      "material": "CRYING_OBSIDIAN",
+      "amount": 12,
+      "weight": 30.0,
+      "rarityColor": "#A855F7",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "v_shulker",
+      "displayName": "<light_purple>Shulker Shells",
+      "material": "SHULKER_SHELL",
+      "amount": 2,
+      "weight": 22.0,
+      "rarityColor": "#D946EF",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "v_elytra",
+      "displayName": "<light_purple><bold>Elytra",
+      "material": "ELYTRA",
+      "amount": 1,
+      "weight": 5.0,
+      "rarityColor": "#E879F9",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "v_breath",
+      "displayName": "<dark_purple><bold>Dragon's Breath",
+      "material": "DRAGON_BREATH",
+      "amount": 8,
+      "weight": 8.0,
+      "rarityColor": "#9333EA",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

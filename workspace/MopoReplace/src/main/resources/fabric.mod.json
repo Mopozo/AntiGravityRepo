@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "moporeplace",
+	"version": "${version}",
+	"name": "MopoReplace",
+	"description": "Axiom-style client-side block replace tool with translucent ghost preview",
+	"authors": [
+		"Mopo"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"mixins": [
+		{
+			"config": "moporeplace.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"entrypoints": {
+		"main": [
+			"com.mopo.replace.MopoReplace"
+		],
+		"client": [
+			"com.mopo.replace.client.MopoReplaceClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

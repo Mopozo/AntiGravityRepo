@@ -1,0 +1,20 @@
+vanilla-structures:
+- minecraft:trial_chambers/chamber/chamber_1
+- minecraft:trial_chambers/chamber/chamber_2
+- minecraft:trial_chambers/chamber/chamber_4
+- minecraft:trial_chambers/chamber/chamber_8
+- minecraft:trial_chambers/chamber/assembly
+- minecraft:trial_chambers/chamber/eruption
+- minecraft:trial_chambers/chamber/pedestal
+- minecraft:trial_chambers/hallway/straight
+- minecraft:trial_chambers/hallway/left_corner
+- minecraft:trial_chambers/hallway/right_corner
+- minecraft:trial_chambers/hallway/encounter_1
+- minecraft:trial_chambers/hallway/encounter_2
+- minecraft:trial_chambers/hallway/encounter_3
+- minecraft:trial_chambers/hallway/cache_1
+- minecraft:trial_chambers/hallway/rubble
+- minecraft:trial_chambers/intersection/intersection_1
+- minecraft:trial_chambers/intersection/intersection_2
+- minecraft:trial_chambers/corridor/entrance_1
+- minecraft:trial_chambers/corridor/atrium_1

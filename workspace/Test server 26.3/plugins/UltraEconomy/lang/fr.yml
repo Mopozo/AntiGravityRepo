@@ -1,0 +1,57 @@
+no-permission: Tu n'as pas la permission de faire cela.
+player-only: Seuls les joueurs peuvent utiliser cette commande.
+player-not-found: Le joueur <player> n'est pas en ligne.
+usage: 'Utilisation : <usage>'
+invalid-number: <value> n'est pas un nombre valide.
+reloaded: Configuration rechargée.
+version: 'Version installée : <accent><version></accent>.'
+language-current: 'Langue par défaut : <accent><language></accent>'
+language-set: Langue par défaut définie sur <accent><language></accent>.
+language-unknown: 'Langue inconnue. Disponibles : <languages>'
+teleport-warmup: Téléportation dans <accent><time></accent> – ne bouge pas !
+teleport-cancelled: 'Téléportation annulée : tu as bougé ou subi des dégâts.'
+cooldown: Patiente encore <time>.
+not-enough-money: Il te faut <amount> pour cela.
+world-missing: Le monde de destination n'est pas chargé.
+gui-previous: <brand>Page précédente</brand>
+gui-next: <brand>Page suivante</brand>
+gui-back: <brand>Retour</brand>
+gui-close: <error>Fermer</error>
+gui-confirm: <green>Confirmer</green>
+gui-cancel: <error>Annuler</error>
+balance: 'Solde : <accent><balance></accent>'
+balance-other: 'Solde de <accent><player></accent> : <accent><balance></accent>'
+pay-sent: Tu as envoyé <accent><amount></accent> à <accent><player></accent>.
+pay-received: <accent>+ <amount></accent> de <accent><player></accent>
+pay-confirm: Envoyer <accent><amount></accent> à <accent><player></accent> ? <green><click:run_command:'/pay
+  confirm'>[Confirmer]</click></green> <muted>(30s)
+eco-give: '<accent><amount></accent> donnés à <accent><player></accent>. Nouveau solde
+  : <accent><balance></accent>'
+eco-take: '<accent><amount></accent> retirés à <accent><player></accent>. Nouveau
+  solde : <accent><balance></accent>'
+eco-set: Solde de <accent><player></accent> défini sur <accent><balance></accent>.
+insufficient-funds: Fonds insuffisants – il te manque <amount>.
+pay-self: Tu ne peux pas te payer toi-même.
+pay-minimum: Le montant minimal que tu peux envoyer est <amount>.
+pay-nothing-to-confirm: Il n'y a aucun paiement à confirmer.
+player-unknown: <player> n'a pas de compte sur ce serveur.
+currency-unknown: La monnaie <currency> n'existe pas.
+log-empty: Aucune transaction trouvée pour <player>.
+baltop-title: Top · <currency>
+baltop-lore: 'Solde : <white><balance>'
+currency-button: <brand>Monnaie</brand>
+currency-lore: |-
+  Affichée : <white><currency>
+
+  <accent>▸</accent> Clique pour changer
+log-title: Transactions · <player>
+log-lore: |-
+  De : <white><from>
+  À : <white><to>
+  Montant : <white><amount>
+  Date : <white><date>
+help-balance: Afficher ton solde
+help-pay: Envoyer de l'argent à un joueur
+help-baltop: Ouvrir le classement
+help-eco: Donner, retirer ou définir des soldes
+help-ultraeconomy: Aide, rechargement, version, langue et journal des transactions

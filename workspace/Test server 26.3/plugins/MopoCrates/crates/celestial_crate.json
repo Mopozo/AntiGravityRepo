@@ -1,0 +1,89 @@
+{
+  "id": "celestial_crate",
+  "displayName": "<white><bold>Celestial Crate",
+  "description": "Radiant starlight vault descending from the heavens.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "NETHER_STAR",
+  "keyDisplayName": "<white><bold>Celestial Key",
+  "keyLore": [
+    "<gray>Use at a <yellow>Celestial Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<yellow><bold>CELESTIAL CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "celestial_relic",
+  "idleEffectId": "golden_aura",
+  "openEffectId": "arcane_helix",
+  "winEffectId": "solar_supernova",
+  "animationId": "royal_ascension",
+  "rewards": [
+    {
+      "id": "s_dblock",
+      "displayName": "<aqua>Diamond Blocks",
+      "material": "DIAMOND_BLOCK",
+      "amount": 3,
+      "weight": 34.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "s_emblock",
+      "displayName": "<green>Emerald Blocks",
+      "material": "EMERALD_BLOCK",
+      "amount": 4,
+      "weight": 28.0,
+      "rarityColor": "#4ADE80",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "s_gapple",
+      "displayName": "<gold>Golden Apples",
+      "material": "GOLDEN_APPLE",
+      "amount": 12,
+      "weight": 22.0,
+      "rarityColor": "#FFD166",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "s_star",
+      "displayName": "<yellow><bold>Nether Stars",
+      "material": "NETHER_STAR",
+      "amount": 2,
+      "weight": 10.0,
+      "rarityColor": "#FFFBEB",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "s_god",
+      "displayName": "<gold><bold>Enchanted Golden Apples",
+      "material": "ENCHANTED_GOLDEN_APPLE",
+      "amount": 4,
+      "weight": 6.0,
+      "rarityColor": "#F59E0B",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

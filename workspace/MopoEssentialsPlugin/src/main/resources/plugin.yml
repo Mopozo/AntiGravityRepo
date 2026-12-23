@@ -1,0 +1,28 @@
+name: MopoEssentials
+version: '${project.version}'
+main: com.mopo.essentials.plugin.MopoEssentialsPlugin
+api-version: '26.3'
+depend: [AgentLib]
+description: Companion Paper plugin for MopoEssentials (Vault survival permissions, item bridge, Sound Studio track storage & public plugin API).
+
+permissions:
+  Mopo.Essentials.Survival.VaultAdmin:
+    description: Allows grabbing items from the MopoEssentials Vault while in Survival mode.
+    default: op
+  mopoessentials.use:
+    description: Allows applying item edits through the MopoEssentials plugin bridge.
+    default: op
+  mopoessentials.sound.play:
+    description: Allows playing saved Sound Studio tracks via commands.
+    default: op
+  mopoessentials.sound.manage:
+    description: Allows uploading, saving, and deleting Sound Studio tracks.
+    default: op
+  mopoessentials.admin:
+    description: Full MopoEssentials administration access.
+    default: op
+    children:
+      Mopo.Essentials.Survival.VaultAdmin: true
+      mopoessentials.use: true
+      mopoessentials.sound.play: true
+      mopoessentials.sound.manage: true

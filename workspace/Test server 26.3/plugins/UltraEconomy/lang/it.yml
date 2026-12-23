@@ -1,0 +1,57 @@
+no-permission: Non hai il permesso per farlo.
+player-only: Solo i giocatori possono usare questo comando.
+player-not-found: Il giocatore <player> non è online.
+usage: 'Uso: <usage>'
+invalid-number: <value> non è un numero valido.
+reloaded: Configurazione ricaricata.
+version: 'Versione installata: <accent><version></accent>.'
+language-current: 'Lingua predefinita: <accent><language></accent>'
+language-set: Lingua predefinita impostata su <accent><language></accent>.
+language-unknown: 'Lingua sconosciuta. Disponibili: <languages>'
+teleport-warmup: Teletrasporto tra <accent><time></accent> – non muoverti!
+teleport-cancelled: 'Teletrasporto annullato: ti sei mosso o hai subito danni.'
+cooldown: Attendi ancora <time>.
+not-enough-money: Per questo ti servono <amount>.
+world-missing: Il mondo di destinazione non è caricato.
+gui-previous: <brand>Pagina precedente</brand>
+gui-next: <brand>Pagina successiva</brand>
+gui-back: <brand>Indietro</brand>
+gui-close: <error>Chiudi</error>
+gui-confirm: <green>Conferma</green>
+gui-cancel: <error>Annulla</error>
+balance: 'Saldo: <accent><balance></accent>'
+balance-other: 'Saldo di <accent><player></accent>: <accent><balance></accent>'
+pay-sent: Hai inviato <accent><amount></accent> a <accent><player></accent>.
+pay-received: <accent>+ <amount></accent> da <accent><player></accent>
+pay-confirm: Inviare <accent><amount></accent> a <accent><player></accent>? <green><click:run_command:'/pay
+  confirm'>[Conferma]</click></green> <muted>(30s)
+eco-give: 'Dati <accent><amount></accent> a <accent><player></accent>. Nuovo saldo:
+  <accent><balance></accent>'
+eco-take: 'Tolti <accent><amount></accent> a <accent><player></accent>. Nuovo saldo:
+  <accent><balance></accent>'
+eco-set: Saldo di <accent><player></accent> impostato a <accent><balance></accent>.
+insufficient-funds: Fondi insufficienti – ti mancano <amount>.
+pay-self: Non puoi pagare te stesso.
+pay-minimum: L'importo minimo che puoi inviare è <amount>.
+pay-nothing-to-confirm: Non c'è nessun pagamento da confermare.
+player-unknown: <player> non ha un conto su questo server.
+currency-unknown: La valuta <currency> non esiste.
+log-empty: Nessuna transazione trovata per <player>.
+baltop-title: Top · <currency>
+baltop-lore: 'Saldo: <white><balance>'
+currency-button: <brand>Valuta</brand>
+currency-lore: |-
+  Mostrata: <white><currency>
+
+  <accent>▸</accent> Clicca per cambiare
+log-title: Transazioni · <player>
+log-lore: |-
+  Da: <white><from>
+  A: <white><to>
+  Importo: <white><amount>
+  Data: <white><date>
+help-balance: Mostra il tuo saldo
+help-pay: Invia denaro a un giocatore
+help-baltop: Apri la classifica
+help-eco: Dai, togli o imposta i saldi
+help-ultraeconomy: Aiuto, ricarica, versione, lingua e registro delle transazioni

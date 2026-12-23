@@ -1,0 +1,30 @@
+instance-world: mopodungeons_instances
+plot-spacing: 512
+max-structure-dimension: 48
+
+gameplay:
+  protect-dungeon-blocks: true
+  keep-inventory-in-dungeon: true
+  completion-delay-seconds: 15
+  rooms-placed-per-tick: 2
+
+jigsaw-tags:
+  door:
+    - "mopodungeons:door"
+    - "minecraft:in_connector"
+    - "minecraft:entrance"
+  mob:
+    - "mopodungeons:mob_spawn"
+    - "mopodungeons:mob:*"
+    - "minecraft:spawner_connector"
+  boss:
+    - "mopodungeons:boss_spawn"
+    - "mopodungeons:boss"
+  loot:
+    - "mopodungeons:loot"
+    - "mopodungeons:loot_barrel"
+    - "minecraft:reward_connector"
+    - "minecraft:chest_connector"
+  player-spawn:
+    - "mopodungeons:player_spawn"
+    - "mopodungeons:start"

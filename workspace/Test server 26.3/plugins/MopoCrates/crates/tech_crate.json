@@ -1,0 +1,89 @@
+{
+  "id": "tech_crate",
+  "displayName": "<aqua><bold>Tech Crate",
+  "description": "Futuristic quantum reactor housing high-tech rewards.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "REDSTONE",
+  "keyDisplayName": "<aqua><bold>Quantum Key",
+  "keyLore": [
+    "<gray>Use at a <aqua>Tech Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<aqua><bold>TECH CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "tech_core",
+  "idleEffectId": "quantum_pulse",
+  "openEffectId": "quantum_pulse",
+  "winEffectId": "solar_supernova",
+  "animationId": "quantum_warp",
+  "rewards": [
+    {
+      "id": "t_iron",
+      "displayName": "<white>Iron Blocks",
+      "material": "IRON_BLOCK",
+      "amount": 6,
+      "weight": 38.0,
+      "rarityColor": "#CBD5E1",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "t_redstone",
+      "displayName": "<red>Redstone Blocks",
+      "material": "REDSTONE_BLOCK",
+      "amount": 8,
+      "weight": 28.0,
+      "rarityColor": "#EF4444",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "t_lantern",
+      "displayName": "<aqua>Sea Lanterns",
+      "material": "SEA_LANTERN",
+      "amount": 12,
+      "weight": 20.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "t_conduit",
+      "displayName": "<aqua><bold>Conduit",
+      "material": "CONDUIT",
+      "amount": 1,
+      "weight": 10.0,
+      "rarityColor": "#00E5FF",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "t_beacon",
+      "displayName": "<yellow><bold>Beacon",
+      "material": "BEACON",
+      "amount": 1,
+      "weight": 4.0,
+      "rarityColor": "#FDE047",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

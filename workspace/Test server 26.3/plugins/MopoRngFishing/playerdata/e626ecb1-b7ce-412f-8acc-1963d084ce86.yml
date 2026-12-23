@@ -1,0 +1,24 @@
+uuid: e626ecb1-b7ce-412f-8acc-1963d084ce86
+name: TheMopo
+stats:
+  baseLuck: 500.25
+  baseLuckMultiplier: 500.1
+  baseFishingSpeed: 500.5
+  baseExpMultiplier: 1.15
+  baseSellMultiplier: 1.15
+  baseMutationLuck: 50000.0
+progress:
+  level: 42
+  exp: 7460253.0
+  rebirths: 1
+  fallbackBalance: 0.0
+  totalCatches: 84
+caughtDrops:
+  salmon: 16
+  pufferfish: 13
+  cod: 22
+  abyssal_trident: 33
+  prismarine_crystal: 6
+  nautilus_shell: 6
+  tropical_fish: 7
+  heart_of_the_sea: 2

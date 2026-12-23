@@ -1,0 +1,41 @@
+{
+  "id": "arcane_helix",
+  "name": "Arcane Helix",
+  "description": "Crisp twin rising helix with rotating rune ring",
+  "layers": [
+    {
+      "shape": "DOUBLE_HELIX",
+      "particle": "DUST",
+      "colorHex": "#A855F7",
+      "colorEndHex": "#38BDF8",
+      "dustSize": 0.62,
+      "radius": 1.12,
+      "height": 1.65,
+      "count": 10,
+      "speed": 0.03,
+      "yOffset": 0.12,
+      "intervalTicks": 6
+    },
+    {
+      "shape": "RUNE_CIRCLE",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#E879F9",
+      "colorEndHex": "#6366F1",
+      "dustSize": 0.6,
+      "radius": 1.28,
+      "height": 0.2,
+      "count": 10,
+      "speed": 0.02,
+      "yOffset": 0.1,
+      "intervalTicks": 8
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "BLOCK_AMETHYST_BLOCK_CHIME",
+      "volume": 1.0,
+      "pitch": 1.1,
+      "delayTicks": 0
+    }
+  ]
+}

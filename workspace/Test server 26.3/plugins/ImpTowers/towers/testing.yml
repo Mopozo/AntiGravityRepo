@@ -1,0 +1,56 @@
+id: testing
+display-name: testing
+icon: MOSSY_STONE_BRICKS
+enabled: true
+lives:
+  easy: 5
+  normal: 3
+  hard: 1
+floors-data:
+  f1:
+    number: 1
+    template-id: test
+    boss-count: 1
+    mobs:
+      m0:
+        type: PIGLIN
+        count: 6
+        hp-override: 10.0
+        damage-override: 10.0
+    loot:
+      9eaecb2f:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCcm5mXmlyUmFZilZSTWJUaX5SfwszAmpxfmlfCwMDAyAAAa+yZUjwAAAA=
+        chance: 25.0
+        min: 1
+        max: 1
+      '38281699':
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCcm5mXmlyUmFZilZ6TX15ckp+XyszAmpxfmlfCwMDAyAAA10CsRzwAAAA=
+        chance: 25.0
+        min: 1
+        max: 1
+      a9745d24:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCem5mXmlyUmFZiVZybn1+SEZ+UWJyYU8LMwJqcX5pXwsDAwMgAAJpkceZAAAAA
+        chance: 25.0
+        min: 1
+        max: 1
+      583c752b:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCWm5mXmlyUmFZilZSTWJUaX5BfnpJaxMzAmpxfmlfCwMDAyAAANmaqnT8AAAA=
+        chance: 25.0
+        min: 5
+        max: 5
+  f2:
+    number: 2
+    template-id: test
+    boss-id: floor2
+    boss-count: 1
+    loot:
+      58b575ab:
+        item: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCSm5mXmlyUmFZiVZ6fn5KaF59YkcrMwJqcX5pXwsDAwMgAAKynBF89AAAA
+        chance: 25.0
+        min: 1
+        max: 1
+  f3:
+    number: 3
+    template-id: test
+    boss-id: floor3
+    boss-count: 1

@@ -1,0 +1,20 @@
+uuid: 28578a89-e9de-4ad8-8110-ddc6977bbbef
+name: Impales
+stats:
+  baseLuck: 0.0
+  baseLuckMultiplier: 1.0
+  baseFishingSpeed: 0.0
+  baseExpMultiplier: 1.0
+  baseSellMultiplier: 1.0
+  baseMutationLuck: 0.0
+progress:
+  level: 2
+  exp: 104.0
+  rebirths: 0
+  fallbackBalance: 0.0
+  totalCatches: 4
+caughtDrops:
+  cod: 1
+  tropical_fish: 1
+  prismarine_crystal: 1
+  salmon: 1

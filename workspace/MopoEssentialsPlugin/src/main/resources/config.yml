@@ -1,0 +1,4 @@
+# MopoEssentials Companion Plugin Configuration
+max-stack-size: 99
+allow-sound-uploads: true
+default-playback-radius: 32.0

@@ -1,0 +1,6 @@
+name: AgentLib
+version: '${project.version}'
+main: agent.agentLib.AgentLib
+api-version: '26.3'
+load: POSTWORLD
+softdepend: [Vault]

@@ -1,0 +1,41 @@
+{
+  "id": "ocean_maelstrom",
+  "name": "Ocean Maelstrom",
+  "description": "Deep cyan vortex and floating bubble halo",
+  "layers": [
+    {
+      "shape": "VORTEX",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#06B6D4",
+      "colorEndHex": "#1D4ED8",
+      "dustSize": 0.6,
+      "radius": 1.3,
+      "height": 1.55,
+      "count": 12,
+      "speed": 0.03,
+      "yOffset": 0.12,
+      "intervalTicks": 6
+    },
+    {
+      "shape": "HALO",
+      "particle": "BUBBLE_POP",
+      "colorHex": "#E0F2FE",
+      "colorEndHex": "#06B6D4",
+      "dustSize": 0.6,
+      "radius": 1.05,
+      "height": 0.4,
+      "count": 6,
+      "speed": 0.03,
+      "yOffset": 0.95,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "BLOCK_CONDUIT_ACTIVATE",
+      "volume": 0.8,
+      "pitch": 1.1,
+      "delayTicks": 0
+    }
+  ]
+}

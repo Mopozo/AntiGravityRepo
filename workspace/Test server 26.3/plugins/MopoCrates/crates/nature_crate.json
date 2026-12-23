@@ -1,0 +1,89 @@
+{
+  "id": "nature_crate",
+  "displayName": "<green><bold>Nature Crate",
+  "description": "Serene blossom shrine overflowing with verdant gifts.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "EMERALD",
+  "keyDisplayName": "<green><bold>Nature Key",
+  "keyLore": [
+    "<gray>Use at a <green>Nature Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<green><bold>NATURE CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "nature_shrine",
+  "idleEffectId": "emerald_bloom",
+  "openEffectId": "emerald_bloom",
+  "winEffectId": "treasure_jackpot",
+  "animationId": "nature_bloom",
+  "rewards": [
+    {
+      "id": "n_emerald",
+      "displayName": "<green>Emeralds",
+      "material": "EMERALD",
+      "amount": 20,
+      "weight": 38.0,
+      "rarityColor": "#4ADE80",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "n_honey",
+      "displayName": "<gold>Honey Blocks",
+      "material": "HONEY_BLOCK",
+      "amount": 8,
+      "weight": 28.0,
+      "rarityColor": "#FACC15",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "n_cherry",
+      "displayName": "<light_purple>Cherry Logs",
+      "material": "CHERRY_LOG",
+      "amount": 32,
+      "weight": 20.0,
+      "rarityColor": "#F9A8D4",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "n_gapple",
+      "displayName": "<gold><bold>Golden Apples",
+      "material": "GOLDEN_APPLE",
+      "amount": 8,
+      "weight": 10.0,
+      "rarityColor": "#FFD166",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "n_totem",
+      "displayName": "<green><bold>Totem of Undying",
+      "material": "TOTEM_OF_UNDYING",
+      "amount": 1,
+      "weight": 4.0,
+      "rarityColor": "#22C55E",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

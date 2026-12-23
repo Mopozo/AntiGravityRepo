@@ -1,0 +1,76 @@
+{
+  "tools": {
+    "blender_local": {
+      "name": "blender_local",
+      "path": "instructions/scripts/tools/general/blender_local.py",
+      "scope": "general",
+      "summary": "Run headless Blender 5.x Python (bpy) scripts locally with log filtering, .blend persistence, .glb/.obj/.fbx/.stl export, render helpers, and compact scene inspection",
+      "triggers": "blender, bpy, .blend, 3d model, glb export, headless blender",
+      "usage": "[script.py | --code CODE | --inspect] [--blend scene.blend] [--save out.blend] [--export out.glb] [--render out.png] [--clear]"
+    },
+    "learn_audit": {
+      "name": "learn_audit",
+      "path": "instructions/skills/learn-router/scripts/learn_audit.py",
+      "scope": "skill:learn-router",
+      "summary": "Audit rules for dupes/bloat/leaks/broken links and scan transcripts for script candidates",
+      "triggers": "/learn audit, rule hygiene, duplicate rules, high token, transcript scan, script candidate",
+      "usage": "[--rules] [--transcript <path> | --latest-transcript]"
+    },
+    "learn_fast": {
+      "name": "learn_fast",
+      "path": "instructions/skills/learn-router/scripts/learn_fast.py",
+      "scope": "skill:learn-router",
+      "summary": "One-shot auto-routed /learn apply, batch, map, and new-category CLI",
+      "triggers": "/learn, save rule, batch rules, new category, zero-read upsert",
+      "usage": "<apply|batch|map|new-category> [flags]"
+    },
+    "mc_asset_loop": {
+      "name": "mc_asset_loop",
+      "path": "instructions/scripts/tools/blender/mc_asset_loop.py",
+      "scope": "blender",
+      "summary": "Zero-token local MC Blender asset loop: AST inspect + ASCII/PvP/gen-symmetry audit, build+validate+render, 6-view contact sheet, README sync, watch mode, and compact live MCP rebuild",
+      "triggers": "blender,skygen,minecraft,contact sheet,pvp audit,rebuild,watch,renders,voxel",
+      "usage": "<inspect|run|sheet|watch|live-snippet> <asset_slug_or_dir> [--render] [--sync-readme] [--no-sheet] [--no-map]"
+    },
+    "mc_asset_scaffold": {
+      "name": "mc_asset_scaffold",
+      "path": "instructions/scripts/tools/blender/mc_asset_scaffold.py",
+      "scope": "blender",
+      "summary": "Scaffold a reusable Minecraft Blender asset (unified voxel_core, Blender 5.3 scene builder, exporter, and modular orchestrator)",
+      "triggers": "blender,minecraft,scaffold,voxel,asset,island,building,structure",
+      "usage": "<category> <slug> [--lighting daylight|deep_dark] [--bounds minx,maxx,miny,maxy,minz,maxz]"
+    },
+    "mc_voxel_validate": {
+      "name": "mc_voxel_validate",
+      "path": "instructions/scripts/tools/blender/mc_voxel_validate.py",
+      "scope": "blender",
+      "summary": "Run 6-point Minecraft voxel/schematic readiness checks (blockstates, pairs, structural support, 0.5-block slab gaps, orphans)",
+      "triggers": "voxel,schematic,minecraft,validate,blender,floating",
+      "usage": "<voxels.json.gz> [--json]"
+    },
+    "project_verify": {
+      "name": "project_verify",
+      "path": "instructions/scripts/tools/build-tooling/project_verify.py",
+      "scope": "build-tooling",
+      "summary": "Auto-detect Fabric Gradle vs Paper Maven for workspace/<Project>, enforce a hard timeout, and filter build logs to compiler errors",
+      "triggers": "gradle build, maven package, compile check, verify build, mvn.cmd",
+      "usage": "<Project> [--package] [--timeout 120]"
+    },
+    "script_scaffold": {
+      "name": "script_scaffold",
+      "path": "instructions/skills/learn-router/scripts/script_scaffold.py",
+      "scope": "skill:learn-router",
+      "summary": "Scaffold, auto-place, syntax-check, smoke-test, and register reusable Python tools",
+      "triggers": "create script, high token script, place python script, tool registry",
+      "usage": "<new|locate|list|sync> [flags]"
+    },
+    "vanilla_structures": {
+      "name": "vanilla_structures",
+      "path": "instructions/scripts/tools/paper-plugins/vanilla_structures.py",
+      "scope": "paper-plugins",
+      "summary": "List and inspect MC 26.3 vanilla structure .nbt keys, dimensions, Jigsaw connectors, and containers from the local Loom cache",
+      "triggers": "vanilla structure,trial_chambers,jigsaw,nbt structure,structure preset",
+      "usage": "[--prefix <path>] [--inspect] [--limit <n>]"
+    }
+  }
+}

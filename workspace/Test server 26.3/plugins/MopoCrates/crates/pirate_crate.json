@@ -1,0 +1,89 @@
+{
+  "id": "pirate_crate",
+  "displayName": "<yellow><bold>Pirate Crate",
+  "description": "Sunken sea chest stuffed with gold doubloons and ocean relics.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "NAUTILUS_SHELL",
+  "keyDisplayName": "<yellow><bold>Pirate Key",
+  "keyLore": [
+    "<gray>Use at a <yellow>Pirate Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<yellow><bold>PIRATE CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "pirate_treasure",
+  "idleEffectId": "ocean_maelstrom",
+  "openEffectId": "ocean_maelstrom",
+  "winEffectId": "treasure_jackpot",
+  "animationId": "pirate_jackpot",
+  "rewards": [
+    {
+      "id": "p_gold",
+      "displayName": "<gold>Gold Blocks",
+      "material": "GOLD_BLOCK",
+      "amount": 4,
+      "weight": 36.0,
+      "rarityColor": "#FACC15",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "p_naut",
+      "displayName": "<aqua>Nautilus Shells",
+      "material": "NAUTILUS_SHELL",
+      "amount": 4,
+      "weight": 30.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "p_heart",
+      "displayName": "<dark_aqua>Heart of the Sea",
+      "material": "HEART_OF_THE_SEA",
+      "amount": 1,
+      "weight": 20.0,
+      "rarityColor": "#06B6D4",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "p_trident",
+      "displayName": "<aqua><bold>Ocean Trident",
+      "material": "TRIDENT",
+      "amount": 1,
+      "weight": 9.0,
+      "rarityColor": "#22D3EE",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "p_sponge",
+      "displayName": "<yellow><bold>Wet Sponge Cache",
+      "material": "SPONGE",
+      "amount": 16,
+      "weight": 5.0,
+      "rarityColor": "#FDE047",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 109287,
+      "minecraft:walk_one_cm": 47407,
+      "minecraft:leave_game": 5,
+      "minecraft:horse_one_cm": 511,
+      "minecraft:mob_kills": 37,
+      "minecraft:walk_under_water_one_cm": 2401,
+      "minecraft:damage_taken": 150,
+      "minecraft:damage_dealt": 2808,
+      "minecraft:play_time": 109287,
+      "minecraft:jump": 407,
+      "minecraft:time_since_death": 109287,
+      "minecraft:drop": 5,
+      "minecraft:sprint_one_cm": 133682,
+      "minecraft:fall_one_cm": 17209,
+      "minecraft:swim_one_cm": 4109,
+      "minecraft:total_world_time": 109287,
+      "minecraft:fly_one_cm": 329088,
+      "minecraft:walk_on_water_one_cm": 38892,
+      "minecraft:crouch_one_cm": 2070,
+      "minecraft:sneak_time": 1051,
+      "minecraft:climb_one_cm": 100,
+      "minecraft:fish_caught": 3
+    },
+    "minecraft:picked_up": {
+      "minecraft:prismarine_crystals": 1,
+      "minecraft:tropical_fish": 1,
+      "minecraft:ink_sac": 128,
+      "minecraft:salmon": 1,
+      "minecraft:cod": 1,
+      "minecraft:wheat_seeds": 6,
+      "minecraft:brown_egg": 1
+    },
+    "minecraft:used": {
+      "minecraft:crimson_nylium": 1,
+      "minecraft:glowstone": 2,
+      "minecraft:smooth_basalt": 348,
+      "minecraft:brown_egg": 1,
+      "minecraft:diamond_sword": 60,
+      "minecraft:fishing_rod": 5
+    },
+    "minecraft:dropped": {
+      "minecraft:wheat_seeds": 5
+    },
+    "minecraft:killed": {
+      "minecraft:squid": 1,
+      "minecraft:piglin": 36
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 130,
+      "minecraft:tall_grass": 23
+    }
+  },
+  "DataVersion": 5023
+}

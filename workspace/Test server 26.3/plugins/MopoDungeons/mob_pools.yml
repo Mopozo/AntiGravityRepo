@@ -1,0 +1,31 @@
+pools:
+  floor_1_mobs:
+    display-name: <yellow>Floor I Mobs
+    entries:
+    - mob-id: crypt_zombie
+      weight: 20.0
+      min-count: 1
+      max-count: 2
+    - mob-id: trial_skeleton
+      weight: 14.0
+      min-count: 1
+      max-count: 2
+    - mob-id: copper_husk
+      weight: 8.0
+      min-count: 1
+      max-count: 1
+  floor_2_mobs:
+    display-name: <red>Floor II Mobs
+    entries:
+    - mob-id: crypt_zombie
+      weight: 14.0
+      min-count: 1
+      max-count: 3
+    - mob-id: trial_skeleton
+      weight: 16.0
+      min-count: 1
+      max-count: 2
+    - mob-id: copper_husk
+      weight: 16.0
+      min-count: 1
+      max-count: 2

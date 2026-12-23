@@ -1,0 +1,54 @@
+{
+  "id": "solar_supernova",
+  "name": "Solar Supernova",
+  "description": "Radiant star burst, end-rod orbit rings, and fireworks",
+  "layers": [
+    {
+      "shape": "STAR",
+      "particle": "DUST",
+      "colorHex": "#FFFBEB",
+      "colorEndHex": "#FDE047",
+      "dustSize": 0.78,
+      "radius": 1.6,
+      "height": 0.3,
+      "count": 14,
+      "speed": 0.03,
+      "yOffset": 1.15,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "ORBIT_RINGS",
+      "particle": "END_ROD",
+      "colorHex": "#FFFBEB",
+      "colorEndHex": "#FFD166",
+      "dustSize": 0.7,
+      "radius": 1.25,
+      "height": 1.0,
+      "count": 12,
+      "speed": 0.02,
+      "yOffset": 1.05,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "BURST",
+      "particle": "FIREWORK",
+      "colorHex": "#FFFBEB",
+      "colorEndHex": "#F59E0B",
+      "dustSize": 0.75,
+      "radius": 1.5,
+      "height": 1.4,
+      "count": 12,
+      "speed": 0.18,
+      "yOffset": 1.2,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "UI_TOAST_CHALLENGE_COMPLETE",
+      "volume": 1.0,
+      "pitch": 1.05,
+      "delayTicks": 0
+    }
+  ]
+}

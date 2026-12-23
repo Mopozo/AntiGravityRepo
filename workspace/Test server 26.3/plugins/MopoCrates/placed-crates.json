@@ -1,0 +1,65 @@
+[
+  {
+    "id": "046849fb",
+    "crateId": "void_crate",
+    "worldName": "world",
+    "x": 1404.5,
+    "y": 68.0,
+    "z": -809.5,
+    "yaw": 90.0
+  },
+  {
+    "id": "086be9a0",
+    "crateId": "tech_crate",
+    "worldName": "world",
+    "x": 1412.5,
+    "y": 68.0,
+    "z": -816.5,
+    "yaw": 90.0
+  },
+  {
+    "id": "fa0a715f",
+    "crateId": "nature_crate",
+    "worldName": "world",
+    "x": 1437.5,
+    "y": 69.0,
+    "z": -820.5,
+    "yaw": 0.0
+  },
+  {
+    "id": "d3674d47",
+    "crateId": "celestial_crate",
+    "worldName": "world",
+    "x": 1414.5,
+    "y": 70.0,
+    "z": -806.5,
+    "yaw": -90.0
+  },
+  {
+    "id": "6de52956",
+    "crateId": "ancient_crate",
+    "worldName": "world",
+    "x": 1436.5,
+    "y": 69.0,
+    "z": -829.5,
+    "yaw": -90.0
+  },
+  {
+    "id": "0f293c3b",
+    "crateId": "royal_crate",
+    "worldName": "world",
+    "x": 1407.5,
+    "y": 67.0,
+    "z": -815.5,
+    "yaw": -180.0
+  },
+  {
+    "id": "c8f170ea",
+    "crateId": "glacial_crate",
+    "worldName": "world",
+    "x": 1442.5,
+    "y": 69.0,
+    "z": -833.5,
+    "yaw": -180.0
+  }
+]

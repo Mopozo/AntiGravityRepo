@@ -1,0 +1,31 @@
+rng:
+  pool-name: airnggens_gens
+
+defaults:
+  roll-cooldown-seconds: 5
+  max-gens: 5
+  totem-slots: 3
+  drop-interval-seconds: 5
+  claim-buffer-size: 54
+  totems-gui-size: 27
+
+performance:
+  autosave-interval-seconds: 300
+  permission-cache-seconds: 15
+tiers: {}
+rarities:
+  normal:
+    display: <gray>Normal
+    chance: 80.0
+    sell-multiplier: 1.0
+    glow: false
+  golden:
+    display: <gradient:#ffd54f:#ffb300><bold>GOLDEN</bold></gradient>
+    chance: 15.0
+    sell-multiplier: 2.0
+    glow: true
+  rainbow:
+    display: <rainbow><bold>RAINBOW</bold></rainbow>
+    chance: 5.0
+    sell-multiplier: 5.0
+    glow: true

@@ -1,0 +1,58 @@
+no-permission: Dazu hast du keine Berechtigung.
+player-only: Diesen Befehl können nur Spieler nutzen.
+player-not-found: Spieler <player> ist nicht online.
+usage: 'Verwendung: <usage>'
+invalid-number: <value> ist keine gültige Zahl.
+reloaded: Konfiguration neu geladen.
+version: Installiert ist Version <accent><version></accent>.
+language-current: 'Standardsprache: <accent><language></accent>'
+language-set: Standardsprache auf <accent><language></accent> gesetzt.
+language-unknown: 'Unbekannte Sprache. Verfügbar: <languages>'
+teleport-warmup: Teleport in <accent><time></accent> – nicht bewegen!
+teleport-cancelled: Teleport abgebrochen, weil du dich bewegt oder Schaden genommen
+  hast.
+cooldown: Bitte warte noch <time>.
+not-enough-money: Dafür brauchst du <amount>.
+world-missing: Die Zielwelt ist nicht geladen.
+gui-previous: <brand>Vorherige Seite</brand>
+gui-next: <brand>Nächste Seite</brand>
+gui-back: <brand>Zurück</brand>
+gui-close: <error>Schließen</error>
+gui-confirm: <green>Bestätigen</green>
+gui-cancel: <error>Abbrechen</error>
+balance: 'Kontostand: <accent><balance></accent>'
+balance-other: 'Kontostand von <accent><player></accent>: <accent><balance></accent>'
+pay-sent: Du hast <accent><amount></accent> an <accent><player></accent> gesendet.
+pay-received: <accent>+ <amount></accent> von <accent><player></accent>
+pay-confirm: <accent><amount></accent> an <accent><player></accent> senden? <green><click:run_command:'/pay
+  confirm'>[Bestätigen]</click></green> <muted>(30s)
+eco-give: '<accent><amount></accent> an <accent><player></accent> gegeben. Neuer Kontostand:
+  <accent><balance></accent>'
+eco-take: '<accent><amount></accent> von <accent><player></accent> abgezogen. Neuer
+  Kontostand: <accent><balance></accent>'
+eco-set: Kontostand von <accent><player></accent> auf <accent><balance></accent> gesetzt.
+insufficient-funds: Nicht genug Geld – dir fehlen <amount>.
+pay-self: Du kannst dir nicht selbst Geld senden.
+pay-minimum: Der kleinste Betrag, den du senden kannst, ist <amount>.
+pay-nothing-to-confirm: Es gibt keine Zahlung zu bestätigen.
+player-unknown: <player> hat kein Konto auf diesem Server.
+currency-unknown: Die Währung <currency> gibt es nicht.
+log-empty: Keine Transaktionen für <player> gefunden.
+baltop-title: Top · <currency>
+baltop-lore: 'Kontostand: <white><balance>'
+currency-button: <brand>Währung</brand>
+currency-lore: |-
+  Angezeigt: <white><currency>
+
+  <accent>▸</accent> Klicken zum Wechseln
+log-title: Transaktionen · <player>
+log-lore: |-
+  Von: <white><from>
+  An: <white><to>
+  Betrag: <white><amount>
+  Datum: <white><date>
+help-balance: Deinen Kontostand anzeigen
+help-pay: Einem Spieler Geld senden
+help-baltop: Die Rangliste öffnen
+help-eco: Kontostände geben, abziehen oder setzen
+help-ultraeconomy: Hilfe, Reload, Version, Sprache und Transaktions-Log

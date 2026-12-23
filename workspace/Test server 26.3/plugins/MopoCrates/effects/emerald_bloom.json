@@ -1,0 +1,41 @@
+{
+  "id": "emerald_bloom",
+  "name": "Emerald Bloom",
+  "description": "Swirling emerald galaxy and gentle cherry petals",
+  "layers": [
+    {
+      "shape": "GALAXY",
+      "particle": "DUST_COLOR_TRANSITION",
+      "colorHex": "#22C55E",
+      "colorEndHex": "#FDE047",
+      "dustSize": 0.6,
+      "radius": 1.35,
+      "height": 0.35,
+      "count": 12,
+      "speed": 0.02,
+      "yOffset": 0.18,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "RAIN",
+      "particle": "CHERRY_LEAVES",
+      "colorHex": "#F9A8D4",
+      "colorEndHex": "#86EFAC",
+      "dustSize": 0.6,
+      "radius": 1.25,
+      "height": 1.85,
+      "count": 5,
+      "speed": 0.05,
+      "yOffset": 0.15,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "BLOCK_AMETHYST_CLUSTER_CHIME",
+      "volume": 0.9,
+      "pitch": 1.2,
+      "delayTicks": 0
+    }
+  ]
+}

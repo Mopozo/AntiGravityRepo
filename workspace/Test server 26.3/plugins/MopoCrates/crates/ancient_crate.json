@@ -1,0 +1,89 @@
+{
+  "id": "ancient_crate",
+  "displayName": "<dark_aqua><bold>Ancient Crate",
+  "description": "Overgrown temple altar hiding lost relics of the past.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "PRISMARINE_SHARD",
+  "keyDisplayName": "<dark_aqua><bold>Relic Key",
+  "keyLore": [
+    "<gray>Use at a <dark_aqua>Ancient Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<dark_aqua><bold>ANCIENT CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "ancient_altar",
+  "idleEffectId": "emerald_bloom",
+  "openEffectId": "arcane_helix",
+  "winEffectId": "treasure_jackpot",
+  "animationId": "nature_bloom",
+  "rewards": [
+    {
+      "id": "a_moss",
+      "displayName": "<green>Moss Blocks",
+      "material": "MOSS_BLOCK",
+      "amount": 32,
+      "weight": 35.0,
+      "rarityColor": "#4ADE80",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "a_gold",
+      "displayName": "<gold>Gold Ingots",
+      "material": "GOLD_INGOT",
+      "amount": 16,
+      "weight": 30.0,
+      "rarityColor": "#FFD166",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "a_prism",
+      "displayName": "<dark_aqua>Prismarine Crystals",
+      "material": "PRISMARINE_CRYSTALS",
+      "amount": 16,
+      "weight": 22.0,
+      "rarityColor": "#5EEAD4",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "a_totem",
+      "displayName": "<gold><bold>Totem of Undying",
+      "material": "TOTEM_OF_UNDYING",
+      "amount": 1,
+      "weight": 9.0,
+      "rarityColor": "#FACC15",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "a_heavy",
+      "displayName": "<aqua><bold>Heavy Core",
+      "material": "HEAVY_CORE",
+      "amount": 1,
+      "weight": 4.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

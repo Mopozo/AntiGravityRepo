@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="18ad2a23-e8f8-4d07-be7b-0da2e51777f0" name="Changes" comment="backup" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DevoxxGenieProjectScanSettings">
+    <option name="useGitIgnore" value="true" />
+    <option name="excludeJavaDoc" value="false" />
+    <option name="excludedDirectories">
+      <list>
+        <option value="build" />
+        <option value=".git" />
+        <option value="bin" />
+        <option value="out" />
+        <option value="target" />
+        <option value="node_modules" />
+        <option value=".idea" />
+      </list>
+    </option>
+    <option name="excludedFiles">
+      <list>
+        <option value="package-lock.json" />
+        <option value="yarn.lock" />
+        <option value=".env" />
+        <option value="build.gradle" />
+        <option value="settings.gradle" />
+      </list>
+    </option>
+    <option name="includedFileExtensions">
+      <list>
+        <option value="java" />
+        <option value="kt" />
+        <option value="groovy" />
+        <option value="scala" />
+        <option value="xml" />
+        <option value="json" />
+        <option value="yaml" />
+        <option value="yml" />
+        <option value="properties" />
+        <option value="txt" />
+        <option value="md" />
+        <option value="js" />
+        <option value="ts" />
+        <option value="css" />
+        <option value="scss" />
+        <option value="html" />
+      </list>
+    </option>
+    <option name="ragExcludedDirectories">
+      <list />
+    </option>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="54" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.9395227492140117" />
+      <entry key="MS500" value="1.9876008614453724" />
+      <entry key="S2" value="1.996885697220376" />
+      <entry key="S5" value="1.9987531130852756" />
+      <entry key="S10" value="1.9993763620805105" />
+      <entry key="S30" value="1.9997985439079924" />
+      <entry key="S60" value="2.0433731980532377" />
+      <entry key="M2" value="5.978599576615608" />
+      <entry key="M5" value="85.45828465334041" />
+      <entry key="M10" value="299.3694802654538" />
+      <entry key="M15" value="513.7089437469002" />
+      <entry key="M30" value="1088.0904614040435" />
+      <entry key="H1" value="1921.04483666666" />
+      <entry key="H2" value="3004.5870168995434" />
+      <entry key="H4" value="4308.544365549885" />
+      <entry key="D1" value="6777.080764264039" />
+      <entry key="W1" value="7465.1433010674245" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.4E-322" />
+      <entry key="S2" value="3.410954914806656E-81" />
+      <entry key="S5" value="6.503548624114304E-33" />
+      <entry key="S10" value="8.06445821125902E-17" />
+      <entry key="S30" value="4.320413543395969E-6" />
+      <entry key="S60" value="0.0020801516719129495" />
+      <entry key="M2" value="0.046912814685850054" />
+      <entry key="M5" value="0.3859947026839313" />
+      <entry key="M10" value="1.0583117237414594" />
+      <entry key="M15" value="1.6750010730768443" />
+      <entry key="M30" value="3.032192890762048" />
+      <entry key="H1" value="4.537620169934883" />
+      <entry key="H2" value="6.051830836155721" />
+      <entry key="H4" value="7.438625524628229" />
+      <entry key="D1" value="9.436045248948474" />
+      <entry key="W1" value="9.914901995146073" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.994408799451384" />
+      <entry key="MS500" value="1.4275195323816638" />
+      <entry key="S2" value="1.8095259394368322" />
+      <entry key="S5" value="1.9190067764441057" />
+      <entry key="S10" value="1.9586573330052912" />
+      <entry key="S30" value="1.986037375283572" />
+      <entry key="S60" value="2.0385215098373743" />
+      <entry key="M2" value="6.021681100856707" />
+      <entry key="M5" value="85.84103211928824" />
+      <entry key="M10" value="300.42393328676684" />
+      <entry key="M15" value="515.3798085596515" />
+      <entry key="M30" value="1091.1186061620645" />
+      <entry key="H1" value="1925.5791562647205" />
+      <entry key="H2" value="3010.6364443260145" />
+      <entry key="H4" value="4315.981369058878" />
+      <entry key="D1" value="6786.516414395427" />
+      <entry key="W1" value="7475.058141791226" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NcdYDPTkCo6ZPgwKGkK8ytXztL" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Build.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/ajwer/Downloads/AntiGravity/workspace/MopoItemEditMod&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.42226312&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;advanced.settings&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Gradle.Build">
+    <configuration name="Build" type="GradleRunConfiguration" factoryName="Gradle">
+      <ExternalSystemSettings>
+        <option name="executionName" value="Build" />
+        <option name="externalProjectPath" value="C:\Users\ajwer\IdeaProjects\MopoItemEditMod" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value="build" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>true</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <ExternalSystemDebugDisabled>false</ExternalSystemDebugDisabled>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>false</RunAsTest>
+      <GradleProfilingDisabled>false</GradleProfilingDisabled>
+      <GradleCoverageDisabled>false</GradleCoverageDisabled>
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-a203e0a19954-intellij.indexing.shared.core-IU-262.10315.125" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.10315.125" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="18ad2a23-e8f8-4d07-be7b-0da2e51777f0" name="Changes" comment="" />
+      <created>1797550335133</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797550335133</updated>
+      <workItem from="1797550336146" duration="29000" />
+      <workItem from="1797550431172" duration="14978000" />
+      <workItem from="1797578292209" duration="16000" />
+      <workItem from="1797580299079" duration="6640000" />
+      <workItem from="1797590780557" duration="6370000" />
+      <workItem from="1797615143883" duration="1271000" />
+      <workItem from="1797618641876" duration="137000" />
+      <workItem from="1797654990750" duration="610000" />
+      <workItem from="1797657377806" duration="599000" />
+      <workItem from="1797745682586" duration="618000" />
+    </task>
+    <task id="LOCAL-00001" summary="backup">
+      <option name="closed" value="true" />
+      <created>1797618771519</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1797618771519</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="backup" />
+    <option name="LAST_COMMIT_MESSAGE" value="backup" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

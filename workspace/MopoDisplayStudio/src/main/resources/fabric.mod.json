@@ -1,0 +1,26 @@
+{
+	"schemaVersion": 1,
+	"id": "mopodisplaystudio",
+	"version": "${version}",
+	"name": "MopoDisplayStudio",
+	"description": "Fully clientside Axiom-style Display Entity Model Editor",
+	"authors": [
+		"Mopo"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"main": [
+			"com.mopo.displaystudio.MopoDisplayStudio"
+		],
+		"client": [
+			"com.mopo.displaystudio.client.MopoDisplayStudioClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

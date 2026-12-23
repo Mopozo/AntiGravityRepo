@@ -1,0 +1,54 @@
+{
+  "id": "shadow_eclipse",
+  "name": "Shadow Eclipse",
+  "description": "Dark witch rune circle, sculk pillars, and shockwave",
+  "layers": [
+    {
+      "shape": "RUNE_CIRCLE",
+      "particle": "WITCH",
+      "colorHex": "#9333EA",
+      "colorEndHex": "#1E1B4B",
+      "dustSize": 0.7,
+      "radius": 1.35,
+      "height": 0.2,
+      "count": 12,
+      "speed": 0.02,
+      "yOffset": 0.18,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "PILLARS",
+      "particle": "SCULK_SOUL",
+      "colorHex": "#38BDF8",
+      "colorEndHex": "#9333EA",
+      "dustSize": 0.7,
+      "radius": 1.2,
+      "height": 1.8,
+      "count": 8,
+      "speed": 0.03,
+      "yOffset": 0.12,
+      "intervalTicks": 8
+    },
+    {
+      "shape": "SHOCKWAVE",
+      "particle": "DUST",
+      "colorHex": "#9333EA",
+      "colorEndHex": "#D946EF",
+      "dustSize": 0.75,
+      "radius": 1.9,
+      "height": 0.2,
+      "count": 14,
+      "speed": 0.04,
+      "yOffset": 0.25,
+      "intervalTicks": 8
+    }
+  ],
+  "sounds": [
+    {
+      "soundId": "ENTITY_WARDEN_SONIC_BOOM",
+      "volume": 0.65,
+      "pitch": 1.2,
+      "delayTicks": 0
+    }
+  ]
+}

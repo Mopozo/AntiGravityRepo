@@ -1,0 +1,34 @@
+{
+  "id": "golden_aura",
+  "name": "Golden Aura",
+  "description": "Warm rotating ring and subtle floating halo",
+  "layers": [
+    {
+      "shape": "RING",
+      "particle": "DUST",
+      "colorHex": "#FFD166",
+      "colorEndHex": "#F59E0B",
+      "dustSize": 0.65,
+      "radius": 1.18,
+      "height": 0.2,
+      "count": 10,
+      "speed": 0.02,
+      "yOffset": 0.14,
+      "intervalTicks": 6
+    },
+    {
+      "shape": "HALO",
+      "particle": "END_ROD",
+      "colorHex": "#FFFFFF",
+      "colorEndHex": "#FFD166",
+      "dustSize": 0.6,
+      "radius": 0.88,
+      "height": 0.4,
+      "count": 4,
+      "speed": 0.01,
+      "yOffset": 1.45,
+      "intervalTicks": 10
+    }
+  ],
+  "sounds": []
+}

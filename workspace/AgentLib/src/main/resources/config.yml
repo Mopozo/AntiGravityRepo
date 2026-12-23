@@ -1,0 +1,11 @@
+RngPool:
+  LuckThreshold: 0.60
+  LuckScalingExponent: 4.0
+  LuckPower: 1.0
+Particles:
+  MaxConcurrentAnimations: 40
+  ViewerRadius: 24.0
+  MaxViewersPerAnimation: 32
+  TickInterval: 2
+Permissions:
+  CacheTtlMillis: 5000

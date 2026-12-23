@@ -1,0 +1,9 @@
+name: Grass
+chance: 5.0
+tier: common
+baseRarityLuck: 0.0
+genItem: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilV6UWFwcn5STn5zNzMCanF+aV8LAwMDIAAD8b8OIPgAAAA==
+dropItem: H4sIAAAAAAAA/+NiYGBm4HZJLEkMSy0qzszPY2AQns/BwJSZwiCam5mXmlyUmFZilV6UWFwcn5STn5zNzMCanF+aV8LAwMDIAAD8b8OIPgAAAA==
+dropValue: 10.0
+dropIntervalSeconds: 1
+baseDropAmount: 1

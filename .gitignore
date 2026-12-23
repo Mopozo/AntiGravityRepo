@@ -1,0 +1,10 @@
+build/
+.gradle/
+node_modules/
+run/
+out/
+target/
+__pycache__/
+*.log
+session.lock
+

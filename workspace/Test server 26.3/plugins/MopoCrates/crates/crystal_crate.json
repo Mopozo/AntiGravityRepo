@@ -1,0 +1,89 @@
+{
+  "id": "crystal_crate",
+  "displayName": "<light_purple><bold>Crystal Crate",
+  "description": "Arcane amethyst pedestal imbued with echoing enchantments.",
+  "keyMode": "BOTH",
+  "cooldownSeconds": 0,
+  "permission": "",
+  "keyMaterial": "AMETHYST_SHARD",
+  "keyDisplayName": "<light_purple><bold>Crystal Key",
+  "keyLore": [
+    "<gray>Use at a <light_purple>Crystal Crate",
+    "<dark_gray>Supports Physical & Virtual keys"
+  ],
+  "keyGlow": true,
+  "hologramEnabled": true,
+  "hologramOffsetY": 2.55,
+  "hologramLines": [
+    "<light_purple><bold>CRYSTAL CRATE",
+    "<gray>Right-Click to Open",
+    "<yellow>Left-Click to Preview"
+  ],
+  "modelId": "crystal_pedestal",
+  "idleEffectId": "arcane_helix",
+  "openEffectId": "arcane_helix",
+  "winEffectId": "celestial_burst",
+  "animationId": "classic_lift_spin",
+  "rewards": [
+    {
+      "id": "c_shards",
+      "displayName": "<light_purple>Amethyst Shards",
+      "material": "AMETHYST_SHARD",
+      "amount": 24,
+      "weight": 38.0,
+      "rarityColor": "#C084FC",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "c_lapis",
+      "displayName": "<blue>Lapis Lazuli",
+      "material": "LAPIS_LAZULI",
+      "amount": 32,
+      "weight": 30.0,
+      "rarityColor": "#60A5FA",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "c_xp",
+      "displayName": "<green>XP Bottles",
+      "material": "EXPERIENCE_BOTTLE",
+      "amount": 16,
+      "weight": 20.0,
+      "rarityColor": "#4ADE80",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": false,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "c_echo",
+      "displayName": "<dark_aqua><bold>Echo Shards",
+      "material": "ECHO_SHARD",
+      "amount": 4,
+      "weight": 9.0,
+      "rarityColor": "#38BDF8",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    },
+    {
+      "id": "c_book",
+      "displayName": "<light_purple><bold>Netherite Upgrade",
+      "material": "NETHERITE_UPGRADE_SMITHING_TEMPLATE",
+      "amount": 1,
+      "weight": 3.0,
+      "rarityColor": "#E879F9",
+      "giveItem": true,
+      "commands": [],
+      "broadcast": true,
+      "broadcastMessage": "<gold>{player} <yellow>won {reward} <yellow>from {crate}!"
+    }
+  ]
+}

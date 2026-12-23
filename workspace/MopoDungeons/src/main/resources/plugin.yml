@@ -1,0 +1,17 @@
+name: MopoDungeons
+version: '1.0.0'
+main: mopo.mopoDungeons.MopoDungeons
+api-version: '26.3'
+depend: [AgentLib]
+description: Fully customizable procedural dungeon plugin using Jigsaw structures, vanilla-style loot pools, and custom scaled mobs.
+
+permissions:
+  mopodungeons.play:
+    description: Allows playing dungeons and managing parties.
+    default: true
+  mopodungeons.admin:
+    description: Allows accessing the master dungeon editor and all admin commands.
+    default: op
+  mopodungeons.structure:
+    description: Allows creating, loading, and editing dungeon room structures and markers.
+    default: op

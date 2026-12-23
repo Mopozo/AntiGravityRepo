@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "e626ecb1-b7ce-412f-8acc-1963d084ce86",
+    "name": "TheMopo",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "28578a89-e9de-4ad8-8110-ddc6977bbbef",
+    "name": "Impales",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

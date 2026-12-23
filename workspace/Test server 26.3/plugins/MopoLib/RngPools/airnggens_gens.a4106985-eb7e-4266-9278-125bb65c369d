@@ -1,0 +1,10 @@
+'name:': airnggens_gens
+'uuid:': a4106985-eb7e-4266-9278-125bb65c369d
+'typeID:': STRING
+Hashmap:
+  '0':
+    Key: log
+    Value: 1.0
+  '1':
+    Key: Grass
+    Value: 5.0
